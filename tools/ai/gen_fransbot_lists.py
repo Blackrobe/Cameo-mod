@@ -67,6 +67,105 @@ LIVE_FIELDS = {
     ("FransStrategicMapBotModule", "VehicleProductionTypes"),
 }
 
+# Narrow registration repair for newly added actor packs. The historical generated
+# file also contains fields outside LIVE_FIELDS; preserve those and other packs.
+ECONOMY_FIELDS = {
+    "FransMcvExpansionManagerBotModule": {"McvTypes", "ConstructionYardTypes",
+        "McvFactoryTypes", "ExpansionRefineryTypes", "ExistingBaseCoverageTypes",
+        "ExploredMapResourceObjectiveTypes"},
+    "FransBaseBuilderBotModule": {"McvTypes", "ConstructionYardTypes", "RefineryTypes",
+        "HarvesterTypes", "PowerTypes", "ProductionTypes", "BarracksTypes",
+        "WarFactoryTypes", "RadarTypes", "SiloTypes"},
+    "FransHarvesterBotModule": {"HarvesterTypes", "RefineryTypes"},
+    "ResourceMapBotModule@fransbot": {"HarvesterTypes", "RefineryTypes", "EnemyBaseBuildingTypes"},
+    "FransUnitBuilderBotModule": {"HarvesterTypes", "PriorityRequestedUnitTypes", "ResourceControlStructureTypes"},
+    "FransStrategicMapBotModule": {"PrimaryBaseTypes", "RefineryTypes"},
+}
+
+# The automatic power classifier excludes every production building to avoid
+# counting a conyard's incidental output as a plant. Army Men has no plant: its
+# HQ is the only positive-power actor and must satisfy the opening's power checks.
+ECONOMY_FIELD_ACTORS = {
+    ("FransMcvExpansionManagerBotModule", "McvFactoryTypes"): {"army_garage"},
+}
+ECONOMY_EXPLICIT = {
+    ("FransBaseBuilderBotModule", "PowerTypes"): {"army_hq"},
+}
+ARMYMEN_ECONOMY_ACTORS = {
+    "army_dozer", "army_hq", "army_harv", "army_refinery",
+    "army_barracks", "army_garage", "army_airfield",
+}
+
+
+def generated_field_pairs(text):
+    pairs = set()
+    module = None
+    for line in text.splitlines():
+        if line.startswith("\t") and not line.startswith("\t\t") and line.endswith(":"):
+            module = line.strip()[:-1]
+        elif line.startswith("\t\t") and not line.startswith("\t\t\t") and ":" in line:
+            pairs.add((module, line.strip().split(":", 1)[0]))
+    return pairs
+
+
+def write_generated_file(text):
+    if OUT.exists():
+        existing = OUT.read_text(encoding="utf8")
+        proposed = generated_field_pairs(text)
+        removed_non_live = {
+            pair for pair in generated_field_pairs(existing)
+            if pair not in proposed and pair not in LIVE_FIELDS
+        }
+        if removed_non_live:
+            fields = ", ".join(f"{module}.{field}" for module, field in sorted(removed_non_live))
+            raise SystemExit("Refusing to remove non-live generated fields: " + fields)
+    OUT.write_text(text, encoding="utf8")
+
+
+def sync_economy_fields(fields, actors, check):
+    """Add trait-derived roles for explicitly named actors without rewriting other lists."""
+    if actors != ARMYMEN_ECONOMY_ACTORS:
+        raise SystemExit("--economy-actors must name the complete scoped Army Men registration set")
+    unknown = actors - {v for module in fields.values() for values in module.values() for v in values}
+    if unknown:
+        raise SystemExit("Unknown generated actor IDs: " + ", ".join(sorted(unknown)))
+    original = OUT.read_bytes()
+    newline = "\r\n" if b"\r\n" in original else "\n"
+    lines = original.decode("utf8").splitlines()
+    module = None
+    changes = []
+    found_fields = set()
+    for i, line in enumerate(lines):
+        if line.startswith("\t") and not line.startswith("\t\t") and line.endswith(":"):
+            module = line.strip()[:-1]
+        elif line.startswith("\t\t") and not line.startswith("\t\t\t") and ":" in line:
+            key, value = line.strip().split(":", 1)
+            if key not in ECONOMY_FIELDS.get(module, set()):
+                continue
+            role = (module, key)
+            found_fields.add(role)
+            generated = set(fields.get(module, {}).get(key, []))
+            generated |= ECONOMY_EXPLICIT.get(role, set())
+            field_actors = ECONOMY_FIELD_ACTORS.get(role, actors)
+            old = set(v.strip() for v in value.split(",") if v.strip())
+            missing = (generated & field_actors & actors) - old
+            if missing:
+                changes.append((module, key, sorted(missing)))
+                lines[i] = "\t\t" + key + ": " + ", ".join(sorted(old | missing))
+    required_fields = {(mod, key) for mod, keys in ECONOMY_FIELDS.items() for key in keys}
+    missing_fields = required_fields - found_fields
+    if missing_fields:
+        raise SystemExit("Required scoped registration fields missing: " +
+                         ", ".join(f"{mod}.{key}" for mod, key in sorted(missing_fields)))
+    for module, key, missing in changes:
+        print(f"{module}.{key}: +{','.join(missing)}")
+    if check:
+        return int(bool(changes))
+    if changes:
+        OUT.write_bytes((newline.join(lines) + newline).encode("utf8"))
+    return 0
+
+
 NAVAL_LOCOMOTORS = {"naval", "lcraft", "amphibius", "swimsuit"}
 LAND_LOCOMOTORS = {"foot", "tracked", "wheeled", "heavytracked", "heavywheeled",
                    "lighttracked", "chem", "subterranean"}
@@ -185,7 +284,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="verify the file matches a fresh generate")
     ap.add_argument("--stdout", action="store_true", help="print the fresh generate to stdout; write nothing (used by the audit)")
+    ap.add_argument("--sync-economy-registrations", action="store_true")
+    ap.add_argument("--check-economy-registrations", action="store_true")
+    ap.add_argument("--economy-actors", help="Complete Army Men actor set for the scoped registration sync")
     args = ap.parse_args()
+    if args.sync_economy_registrations and args.check_economy_registrations:
+        ap.error("Choose sync or check")
+    if (args.sync_economy_registrations or args.check_economy_registrations) and (args.check or args.stdout):
+        ap.error("Economy registration mode cannot be combined with --check or --stdout")
 
     rs = Ruleset(str(ROOT))
     ctx = Ctx(rs)
@@ -589,6 +695,21 @@ def main():
     put("FransUnitBuilderBotModule", "GroundVehicleArtilleryTypes", is_artillery)
     put("FransUnitBuilderBotModule", "IntelGatedMinelayerTypes", is_minelayer)
 
+    if args.sync_economy_registrations or args.check_economy_registrations:
+        actors = csv_set(args.economy_actors or "")
+        return sync_economy_fields(F, actors, args.check_economy_registrations)
+
+    # Check the scoped repair against the complete trait-derived field map. Running
+    # this after FRANS-PRUNE would omit required fields that are intentionally not
+    # emitted by the narrow live-list generator.
+    registration_stale = False
+    if args.check:
+        try:
+            registration_stale = sync_economy_fields(F, ARMYMEN_ECONOMY_ACTORS, check=True)
+        except SystemExit as error:
+            print(error)
+            return 1
+
     # FRANS-PRUNE-01: emit LIVE pairs only; a module with no live field is dropped entirely.
     F = {mod: {fname: vals for fname, vals in fields.items() if (mod, fname) in LIVE_FIELDS}
          for mod, fields in F.items()}
@@ -623,13 +744,13 @@ def main():
 
     if args.check:
         existing = OUT.read_text(encoding="utf8") if OUT.exists() else ""
-        if existing == text:
+        if not registration_stale and existing == text:
             print("fransbot_lists.yaml: UP TO DATE")
             return 0
         print("fransbot_lists.yaml: STALE — rerun tools/ai/gen_fransbot_lists.py")
         return 1
 
-    OUT.write_text(text, encoding="utf8")
+    write_generated_file(text)
     total = sum(len(v) for m in F.values() for v in m.values())
     print(f"wrote {OUT.relative_to(ROOT)}: {total} ids across {sum(len(m) for m in F.values())} fields")
     for mod in sorted(F):
