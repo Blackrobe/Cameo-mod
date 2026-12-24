@@ -224,6 +224,37 @@ td_nod_buggy_machinegun:
 	Range: 4263
 	Warhead@Bullet_Light:
 		Damage: 3896
+		InvalidTargets: Infantry
+	Warhead@MountedGun: AreaDamage
+		ValidTargets: Infantry
+		InvalidTargets: Air
+		ValidRelationships: Ally, Neutral, Enemy
+		FriendlyFireDamage: 50
+		FriendlyFireSpread: 50
+		Damage: 18000
+		Spread: 67
+		Falloff: 100, 0
+		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
+		Versus:
+			None: 105
+			Flak: 100
+			Plate: 75
+			Scout: 34
+			Light: 26
+			Medium: 17
+			Heavy: 15
+			Superheavy: 12
+			Heroic: 23
+			Shield: 30
+			HAZMAT: 21
+			COMPOSITE: 9
+			BLAST: 15
+			REFLECTOR: 15
+			ARMOR: 15
+			CyborgLight: 33
+			CyborgMedium: 24
+			CyborgHeavy: 21
+			CyborgHeroic: 17
 
 	BurstDelays: 5
 	Report: mgun11.aud
@@ -4156,6 +4187,14 @@ td_nod_lasercorvette_corvettedragon:
 
 # CLASSIC-RIFLE FAMILY (Formula v2 scout conversion 2026-07-19): Nod
 # minigunner â€” burst 4, snappier rattle, shorter reach. Laser pair.
+td_nod_minigunner_minigun_field:
+	Inherits: td_nod_minigunner_minigun
+	Warhead@Bullet_Light:
+		Versus:
+			Scout: 32
+		PercentageVersus:
+			Scout: 3
+
 td_nod_minigunner_minigun:
 	Inherits@wh: ^Warhead_Bullet_Light
 	Inherits@proj: ^Projectile_Bullet_Light

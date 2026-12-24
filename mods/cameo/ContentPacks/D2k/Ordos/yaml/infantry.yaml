@@ -137,7 +137,7 @@ ordos_rockettrooper:
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
-		HP: 12000
+		HP: 18000
 	ChangesHealth@SelfHealing:
 		Step: 12
 	Mobile:

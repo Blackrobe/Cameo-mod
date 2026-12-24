@@ -802,6 +802,37 @@ td_gdi_humvee_machinegun:
 	Report: mgun11.aud
 	Warhead@Bullet_Light:
 		Damage: 4698
+		InvalidTargets: Infantry
+	Warhead@MountedGun: AreaDamage
+		ValidTargets: Infantry
+		InvalidTargets: Air
+		ValidRelationships: Ally, Neutral, Enemy
+		FriendlyFireDamage: 50
+		FriendlyFireSpread: 50
+		Damage: 18500
+		Spread: 67
+		Falloff: 100, 0
+		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
+		Versus:
+			None: 105
+			Flak: 100
+			Plate: 75
+			Scout: 40
+			Light: 30
+			Medium: 20
+			Heavy: 17
+			Superheavy: 14
+			Heroic: 27
+			Shield: 35
+			HAZMAT: 25
+			COMPOSITE: 11
+			BLAST: 18
+			REFLECTOR: 18
+			ARMOR: 18
+			CyborgLight: 39
+			CyborgMedium: 29
+			CyborgHeavy: 24
+			CyborgHeroic: 20
 td_gdi_humvee_machinegun_ap:
 	Inherits@wh: ^Warhead_Bullet_Medium
 	Inherits@proj: ^Projectile_Bullet_Medium
@@ -813,6 +844,37 @@ td_gdi_humvee_machinegun_ap:
 	Report: mgun11.aud
 	Warhead@Bullet_Medium:
 		Damage: 4698
+		InvalidTargets: Infantry
+	Warhead@MountedGun: AreaDamage
+		ValidTargets: Infantry
+		InvalidTargets: Air
+		ValidRelationships: Ally, Neutral, Enemy
+		FriendlyFireDamage: 50
+		FriendlyFireSpread: 50
+		Damage: 18500
+		Spread: 100
+		Falloff: 100, 0
+		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
+		Versus:
+			None: 105
+			Flak: 100
+			Plate: 85
+			Scout: 31
+			Light: 29
+			Medium: 23
+			Heavy: 19
+			Superheavy: 16
+			Heroic: 24
+			Shield: 38
+			HAZMAT: 25
+			COMPOSITE: 11
+			BLAST: 18
+			REFLECTOR: 18
+			ARMOR: 18
+			CyborgLight: 38
+			CyborgMedium: 31
+			CyborgHeavy: 27
+			CyborgHeroic: 20
 120mm:
 	Inherits@wh: ^Warhead_CannonHE_Medium
 	Inherits@proj: ^Projectile_Shell_Medium
@@ -5082,6 +5144,14 @@ TDIonCannonDamage:
 		Damage: 400000
 	-Warhead@Tesla_Super_ExtraDamage:
 	-Warhead@Tesla_Heavy_ExtraDamage:
+td_gdi_minigunner_minigun_field:
+	Inherits: td_gdi_minigunner_minigun
+	Warhead@Bullet_Light:
+		Versus:
+			Scout: 32
+		PercentageVersus:
+			Scout: 3
+
 td_gdi_minigunner_minigun:
 	Inherits@wh: ^Warhead_Bullet_Light
 	Inherits@proj: ^Projectile_Bullet_Light

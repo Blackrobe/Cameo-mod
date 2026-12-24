@@ -51,7 +51,7 @@ army_bazooka:
 		BuildPaletteOrder: 30
 		Prerequisites: ~army_barracks
 		Queue: Infantry, RAInfantry
-		Description: template_scout_infantry.description
+		Description: actor_e3.description
 	Mobile:
 		Speed: 50
 	Health:
@@ -204,17 +204,19 @@ army_machinegunner:
 	Mobile:
 		Speed: 49
 	Health:
-		HP: 19000
+		HP: 36000
+	RevealsShroud:
+		Range: 7c0
 	ChangesHealth@SelfHealing:
 		Step: 30
 	Armament@PRIMARY:
-		Weapon: armymen_machinegunner_machinegun
+		Weapon: armymen_machinegunner_field
 		LocalOffset: 500,0,400
 	Armament@GARRISONED:
 		Name: garrisoned
 		Weapon: armymen_machinegunner_machinegun
 	AttackFrontal:
-		FacingTolerance: 0
+		FacingTolerance: 8
 	Voiced:
 		VoiceSet: Armymen_Grunt
 	RenderSprites:

@@ -31,7 +31,7 @@ td_gdi_minigunner:
 		Queue: Infantry, RAInfantry
 		Description: actor_e1.description
 	Armament@PRIMARY:
-		Weapon: td_gdi_minigunner_minigun
+		Weapon: td_gdi_minigunner_minigun_field
 		RequiresCondition: !td_gdi_upgrade_armorpiercingbullets
 	Armament@GARRISONED:
 		Name: garrisoned
@@ -52,6 +52,8 @@ td_gdi_minigunner:
 
 E1: #map import compatibility
 	Inherits: td_gdi_minigunner
+	Armament@PRIMARY:
+		Weapon: td_gdi_minigunner_minigun
 	Buildable:
 		Description: Basic infantry unit.\n  Strong vs Infantry\n  Weak vs Vehicles
 		-Queue:

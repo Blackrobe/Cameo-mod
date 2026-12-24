@@ -60,7 +60,7 @@ atreides_rockettrooper:
 		IconPalette: d2kunit
 		Prerequisites: ~atreides_barracks
 	Health:
-		HP: 40000
+		HP: 20000
 	Mobile:
 		Speed: 42
 	Armament@PRIMARY:

@@ -60,7 +60,7 @@ harkonnen_rockettrooper:
 		IconPalette: d2kunit
 		Prerequisites: ~harkonnen_barracks
 	Health:
-		HP: 40000
+		HP: 20000
 	Mobile:
 		Speed: 42
 	Armament@PRIMARY:
@@ -152,6 +152,10 @@ harkonnen_sardaukar:
 		IdleSequences: stand
 		StandSequences: stand
 		DefaultAttackSequence: shoot
+	# The Baron sheet has one directional death and a separate crushed sequence.
+	WithDeathAnimation:
+		UseDeathTypeSuffix: false
+	-WithDeathAnimation@effect:
 	RenderSprites:
 		Image: harkonnen_sardaukar_baron_elite
 	Voiced:

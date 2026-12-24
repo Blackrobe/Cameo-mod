@@ -33,7 +33,7 @@ td_nod_minigunner:
 		Queue: Infantry, RAInfantry
 		Description: actor_e1.description
 	Armament@PRIMARY:
-		Weapon: td_nod_minigunner_minigun
+		Weapon: td_nod_minigunner_minigun_field
 		RequiresCondition: !td_nod_upgrade_blackmarketupgrades
 	Armament@GARRISONED:
 		Name: garrisoned
