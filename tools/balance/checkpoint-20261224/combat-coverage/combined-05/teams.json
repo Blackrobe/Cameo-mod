@@ -1,0 +1,3533 @@
+{
+ "cases": [
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 216000,
+   "hp_b": 108000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "buzz-tank",
+   "profile": "launcher",
+   "round": 1,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 216000,
+   "hp_b": 108000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "buzz-tank",
+   "profile": "launcher",
+   "round": 2,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 216000,
+   "hp_b": 108000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "buzz-tank",
+   "profile": "launcher",
+   "round": 3,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 216000,
+   "hp_b": 108000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "buzz-tank",
+   "profile": "launcher",
+   "round": 4,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 201000,
+   "hp_b": 108000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "dis-tank",
+   "profile": "launcher",
+   "round": 5,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 201000,
+   "hp_b": 108000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "dis-tank",
+   "profile": "launcher",
+   "round": 6,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 201000,
+   "hp_b": 108000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "dis-tank",
+   "profile": "launcher",
+   "round": 7,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 50
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 201000,
+   "hp_b": 108000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "dis-tank",
+   "profile": "launcher",
+   "round": 8,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 216000,
+   "hp_b": 178000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "tank-line",
+   "round": 9,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 216000,
+   "hp_b": 178000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "tank-line",
+   "round": 10,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 216000,
+   "hp_b": 178000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "tank-line",
+   "round": 11,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 216000,
+   "hp_b": 178000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "tank-line",
+   "round": 12,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 201000,
+   "hp_b": 178000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "tank-line",
+   "round": 13,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 201000,
+   "hp_b": 178000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "tank-line",
+   "round": 14,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 201000,
+   "hp_b": 178000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "tank-line",
+   "round": 15,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 201000,
+   "hp_b": 178000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "tank-line",
+   "round": 16,
+   "spend_a": 1850,
+   "spend_b": 1860
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 216000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "disc-line",
+   "round": 17,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 216000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "disc-line",
+   "round": 18,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 216000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "disc-line",
+   "round": 19,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 216000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "buzz-tank",
+   "profile": "disc-line",
+   "round": 20,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 201000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "disc-line",
+   "round": 21,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 201000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "disc-line",
+   "round": 22,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 201000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "disc-line",
+   "round": 23,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 201000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "dis-tank",
+   "profile": "disc-line",
+   "round": 24,
+   "spend_a": 1850,
+   "spend_b": 1930
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 51,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 126000,
+   "hp_b": 84000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "small-launcher",
+   "round": 25,
+   "spend_a": 1250,
+   "spend_b": 1260
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 45,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 126000,
+   "hp_b": 84000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "small-launcher",
+   "round": 26,
+   "spend_a": 1250,
+   "spend_b": 1260
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 55,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 126000,
+   "hp_b": 84000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "small-launcher",
+   "round": 27,
+   "spend_a": 1250,
+   "spend_b": 1260
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 41,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 126000,
+   "hp_b": 84000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "small-launcher",
+   "round": 28,
+   "spend_a": 1250,
+   "spend_b": 1260
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 50,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 126000,
+   "hp_b": 48000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "rockets",
+   "round": 29,
+   "spend_a": 1250,
+   "spend_b": 1200
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 46,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 126000,
+   "hp_b": 48000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "rockets",
+   "round": 30,
+   "spend_a": 1250,
+   "spend_b": 1200
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 54,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 126000,
+   "hp_b": 48000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "rockets",
+   "round": 31,
+   "spend_a": 1250,
+   "spend_b": 1200
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 42,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 126000,
+   "hp_b": 48000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_nod",
+   "package": "tank-only",
+   "profile": "rockets",
+   "round": 32,
+   "spend_a": 1250,
+   "spend_b": 1200
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 126000,
+   "hp_b": 112000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "tank-only",
+   "profile": "small-line",
+   "round": 33,
+   "spend_a": 1250,
+   "spend_b": 1250
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 126000,
+   "hp_b": 112000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "tank-only",
+   "profile": "small-line",
+   "round": 34,
+   "spend_a": 1250,
+   "spend_b": 1250
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 126000,
+   "hp_b": 112000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "tank-only",
+   "profile": "small-line",
+   "round": 35,
+   "spend_a": 1250,
+   "spend_b": 1250
+  },
+  {
+   "a": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 126000,
+   "hp_b": 112000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "tank-only",
+   "profile": "small-line",
+   "round": 36,
+   "spend_a": 1250,
+   "spend_b": 1250
+  }
+ ],
+ "version": 1
+}

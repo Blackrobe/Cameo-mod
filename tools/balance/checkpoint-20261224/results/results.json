@@ -1,0 +1,297 @@
+{
+  "through": "2026-12-24T07:00:06+00:00",
+  "inputs": {
+    "check": "b8ff3ac355d68038ac854d8fe5bf5dcabbd6aa2c548c16dcb89c56d964f879d4",
+    "roster": "b1df59237858d6a0dc7434e31315e7518740f9689e4794df5b3554d296323801",
+    "trials": "293dd947ca322ee3d02a0be9f07e3eb48be6da26f61fcd2bf6d33a19c645dc5e",
+    "scope": "0a1f54c7faafdb51a67f0b2449dc085df41489a8ee71b1bad70362de33d789b7",
+    "clock": "a5f2a718ea286bfdba6a1b97ba1b3a9a36b6fe116953cada40633d4f6e83f2d9"
+  },
+  "exclusive": {
+    "open": 181,
+    "technical": 6,
+    "role": 19,
+    "integrated": 8
+  },
+  "all": 214,
+  "handoff_minutes": {
+    "role": {
+      "n": 33,
+      "total": 2437.87,
+      "median": 49.36,
+      "min": 0.97,
+      "max": 285.57
+    },
+    "technical": {
+      "n": 16,
+      "total": 238.03,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 97.84
+    },
+    "integrated": {
+      "n": 8,
+      "total": 405.32,
+      "median": 53.07,
+      "min": 0.0,
+      "max": 88.34
+    }
+  },
+  "unresolved_age": {
+    "n": 181,
+    "total": 50637.4,
+    "median": 301.07,
+    "min": 20.67,
+    "max": 355.35
+  },
+  "independent_audit_lag_minutes": {
+    "n": 29,
+    "total": 29.56,
+    "median": 0.52,
+    "min": 0.14,
+    "max": 5.56
+  },
+  "blocks": {
+    "initial": {
+      "actors": 20,
+      "starts": 432,
+      "seconds": 714.0,
+      "completed": 477.3,
+      "other_harness_runs": 0,
+      "starts_per_hour": 2178.2,
+      "setup_gaps": [
+        207.0,
+        29.0
+      ],
+      "delivery_lag_minutes": {
+        "n": 3,
+        "total": 1.94,
+        "median": 0.61,
+        "min": 0.46,
+        "max": 0.87
+      }
+    },
+    "prebuffer": {
+      "actors": 31,
+      "starts": 720,
+      "seconds": 1904.0,
+      "completed": 799.0,
+      "other_harness_runs": 0,
+      "starts_per_hour": 1361.3,
+      "setup_gaps": [
+        52.0,
+        512.0,
+        403.0,
+        137.0
+      ],
+      "delivery_lag_minutes": {
+        "n": 5,
+        "total": 8.01,
+        "median": 1.03,
+        "min": 0.16,
+        "max": 5.56
+      }
+    },
+    "buffered": {
+      "actors": 30,
+      "starts": 720,
+      "seconds": 808.0,
+      "completed": 803.4,
+      "other_harness_runs": 0,
+      "starts_per_hour": 3207.9,
+      "setup_gaps": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delivery_lag_minutes": {
+        "n": 5,
+        "total": 1.65,
+        "median": 0.3,
+        "min": 0.22,
+        "max": 0.52
+      }
+    }
+  },
+  "repeats": {
+    "questions": 928,
+    "signatures": 868,
+    "excess": 60,
+    "different_seed": 60,
+    "changed_counts": 0,
+    "clean_same": 58,
+    "stable_prorated_seconds": 254.29,
+    "all_prorated_seconds": 263.21,
+    "exact_controls": 80,
+    "control_seconds": 244.2,
+    "note": "Build, ordered actors and spend, orders held equal. Outcomes compare four-start totals, not per-seed, first-hit or margin parity. Cross-pack layout, seed, intervention controls and exposures may differ. Pro-rated time includes fixed costs and overstates savings from dropping only a few cases. Controls are not all dispensable."
+  },
+  "gap_scenarios": {
+    "all": {
+      "0.5479999999999999": {
+        "factor": 1.0,
+        "throughput": 1.219,
+        "combat_days": 26.96
+      },
+      "0.7": {
+        "factor": 1.277,
+        "throughput": 1.557,
+        "combat_days": 21.11
+      },
+      "0.8": {
+        "factor": 1.46,
+        "throughput": 1.78,
+        "combat_days": 18.47
+      },
+      "1.0": {
+        "factor": 1.825,
+        "throughput": 2.225,
+        "combat_days": 14.78
+      }
+    },
+    "since": {
+      "0.512": {
+        "factor": 1.0,
+        "throughput": 1.994,
+        "combat_days": 16.49
+      },
+      "0.7": {
+        "factor": 1.367,
+        "throughput": 2.726,
+        "combat_days": 12.06
+      },
+      "0.8": {
+        "factor": 1.562,
+        "throughput": 3.116,
+        "combat_days": 10.55
+      },
+      "1.0": {
+        "factor": 1.953,
+        "throughput": 3.895,
+        "combat_days": 8.44
+      }
+    }
+  },
+  "prior": {
+    "hours": 4.55611,
+    "active_hour_est": 4.55611,
+    "pause_seconds": 0,
+    "capacity": 49206.0,
+    "completed": 24799.1,
+    "completed_pct": 50.4,
+    "unusable_or_pending": 2849.0,
+    "unclassified_or_live": 24406.9,
+    "owners": {
+      "harness": {
+        "finished": 9258.6,
+        "observed_pct": 56.4,
+        "rejected_or_unverified": 308.8,
+        "unclassified_or_live": 7143.4,
+        "longest_gap_including_edges": 467.9,
+        "unclassified_segments_over_180s": 18,
+        "fraction_of_unclassified_over_180s": 0.722
+      },
+      "defenses": {
+        "finished": 6499.0,
+        "observed_pct": 39.6,
+        "rejected_or_unverified": 1274.8,
+        "unclassified_or_live": 9903.0,
+        "longest_gap_including_edges": 947.2,
+        "unclassified_segments_over_180s": 17,
+        "fraction_of_unclassified_over_180s": 0.664
+      },
+      "economy": {
+        "finished": 9041.6,
+        "observed_pct": 55.1,
+        "rejected_or_unverified": 1265.4,
+        "unclassified_or_live": 7360.4,
+        "longest_gap_including_edges": 688.2,
+        "unclassified_segments_over_180s": 15,
+        "fraction_of_unclassified_over_180s": 0.729
+      }
+    }
+  },
+  "interval": {
+    "hours": 2.006,
+    "active_hour_est": 1.986,
+    "pause_seconds": 72.0,
+    "capacity": 21664.8,
+    "completed": 6824.5,
+    "completed_pct": 31.5,
+    "unusable_or_pending": 1085.9,
+    "unclassified_or_live": 14840.3,
+    "owners": {
+      "harness": {
+        "finished": 3694.8,
+        "observed_pct": 51.2,
+        "rejected_or_unverified": 90.7,
+        "unclassified_or_live": 3526.7,
+        "longest_gap_including_edges": 503.1,
+        "unclassified_segments_over_180s": 8,
+        "fraction_of_unclassified_over_180s": 0.726
+      },
+      "defenses": {
+        "finished": 657.1,
+        "observed_pct": 9.1,
+        "rejected_or_unverified": 298.0,
+        "unclassified_or_live": 6564.5,
+        "longest_gap_including_edges": 1393.7,
+        "unclassified_segments_over_180s": 9,
+        "fraction_of_unclassified_over_180s": 0.913
+      },
+      "economy": {
+        "finished": 2472.5,
+        "observed_pct": 34.2,
+        "rejected_or_unverified": 697.2,
+        "unclassified_or_live": 4749.1,
+        "longest_gap_including_edges": 740.2,
+        "unclassified_segments_over_180s": 11,
+        "fraction_of_unclassified_over_180s": 0.945
+      }
+    }
+  },
+  "drivers": {
+    "hours": 6.56211,
+    "active_hour_est": 6.54211,
+    "pause_seconds": 72.0,
+    "capacity": 70870.8,
+    "completed": 31623.6,
+    "completed_pct": 44.62,
+    "unusable_or_pending": 3934.9,
+    "unclassified_or_live": 39247.1,
+    "owners": {
+      "harness": {
+        "finished": 12953.4,
+        "observed_pct": 54.8,
+        "rejected_or_unverified": 399.5,
+        "unclassified_or_live": 10670.1,
+        "longest_gap_including_edges": 503.1,
+        "unclassified_segments_over_180s": 26,
+        "fraction_of_unclassified_over_180s": 0.723
+      },
+      "defenses": {
+        "finished": 7156.1,
+        "observed_pct": 30.3,
+        "rejected_or_unverified": 1572.9,
+        "unclassified_or_live": 16467.5,
+        "longest_gap_including_edges": 1393.7,
+        "unclassified_segments_over_180s": 26,
+        "fraction_of_unclassified_over_180s": 0.772
+      },
+      "economy": {
+        "finished": 11514.1,
+        "observed_pct": 48.7,
+        "rejected_or_unverified": 1962.5,
+        "unclassified_or_live": 12109.5,
+        "longest_gap_including_edges": 1156.4,
+        "unclassified_segments_over_180s": 25,
+        "fraction_of_unclassified_over_180s": 0.814
+      }
+    }
+  },
+  "notes": "First contact is the first nonpilot subject test in a completed run with eligible input. Delays are elapsed overlapping windows and include technical work, score, other tasks and waiting. These are not worker CPU, nor proof all open decisions are close. Filling gaps alone is a what-if, holding decision yield constant; it is not a projection for the whole game. Clock records remain authoritative.",
+  "repeat_table": "3ea930e1503f74af5ad3f48ff35c4f967a44bcb833888bd06e43e8e7a9ff37f3",
+  "first_contact": "c1c50ff03872e22c9f94fc62439bc9efe0ec2a9e6ee4df4883d36acaf543f78a",
+  "seconds": 0.072
+}

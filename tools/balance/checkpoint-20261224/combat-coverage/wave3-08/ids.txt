@@ -1,0 +1,6 @@
+harkonnen_combat_tank
+ixian_heavykodatank
+ixian_kodatank
+ordos_heavycombattank
+ra1_allies_tigerheavytank
+ra1_soviets_heavytank

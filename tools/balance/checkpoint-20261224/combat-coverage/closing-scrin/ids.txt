@@ -1,0 +1,9 @@
+scrin_buzzers
+scrin_corrupter
+scrin_devourer_tank
+scrin_disintegrator
+scrin_gun_walker
+scrin_ravager
+scrin_seeker
+scrin_shard_walker
+scrin_stormrider

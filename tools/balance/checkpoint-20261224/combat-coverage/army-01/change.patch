@@ -1,0 +1,89 @@
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/infantry.yaml
+@@ -51,7 +51,7 @@
+ 		BuildPaletteOrder: 30
+ 		Prerequisites: ~army_barracks
+ 		Queue: Infantry, RAInfantry
+-		Description: template_scout_infantry.description
++		Description: actor_e3.description
+ 	Mobile:
+ 		Speed: 50
+ 	Health:
+@@ -204,17 +204,19 @@
+ 	Mobile:
+ 		Speed: 49
+ 	Health:
+-		HP: 19000
+-	ChangesHealth@SelfHealing:
+-		Step: 30
+-	Armament@PRIMARY:
++		HP: 36000
++	RevealsShroud:
++		Range: 7c0
++	ChangesHealth@SelfHealing:
++		Step: 30
++	Armament@PRIMARY:
++		Weapon: armymen_machinegunner_field
++		LocalOffset: 500,0,400
++	Armament@GARRISONED:
++		Name: garrisoned
+ 		Weapon: armymen_machinegunner_machinegun
+-		LocalOffset: 500,0,400
+-	Armament@GARRISONED:
+-		Name: garrisoned
+-		Weapon: armymen_machinegunner_machinegun
+-	AttackFrontal:
+-		FacingTolerance: 0
++	AttackFrontal:
++		FacingTolerance: 8
+ 	Voiced:
+ 		VoiceSet: Armymen_Grunt
+ 	RenderSprites:
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/aircraft.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/aircraft.yaml
+@@ -116,6 +116,8 @@
+ 	Inherits@AntiInf: ^PrioritizeInfantry
+ 	Inherits@AntiAir: ^PrioritizeAir
+ 	Inherits@eject: ^AircraftEjectOnDeath
++	AutoTargetPriority@VEHICLE:
++		ValidTargets: Vehicle
+ 	Buildable:
+ 		Queue: Aircraft, RAAircraft
+ 		BuildPaletteOrder: 30
+@@ -215,6 +217,8 @@
+ 	Inherits@AntiInf: ^PrioritizeInfantry
+ 	Inherits@AntiAir: ^PrioritizeAir
+ 	Inherits@eject: ^AircraftEjectOnDeath
++	AutoTargetPriority@VEHICLE:
++		ValidTargets: Vehicle
+ 	Buildable:
+ 		Queue: Aircraft, RAAircraft
+ 		BuildPaletteOrder: 30
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
+@@ -548,6 +548,25 @@
+ 			SubmarineHeavy: 7
+ 	Warhead@ShieldHit:
+ 		InvalidTargets: Air
++# Field gun only. Keep the garrison's firing profile unchanged.
++armymen_machinegunner_field:
++	Inherits: armymen_machinegunner_machinegun
++	Warhead@Bullet_Medium_Flat:
++		Versus:
++			None: 220
++			Flak: 220
++			Scout: 70
++			Light: 46
++			Medium: 20
++			Heavy: 15
++			Superheavy: 12
++		PercentageVersus:
++			Scout: 8
++			Light: 6
++			Medium: 3
++			Heavy: 2
++			Superheavy: 1
++
+ armymen_glass_laser:
+ 	Inherits@roleflat: ^Warhead_Laser_Heavy_Flat
+ 	Inherits@wh2: ^Warhead_Laser_Heavy

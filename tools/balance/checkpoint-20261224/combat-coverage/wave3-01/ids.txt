@@ -1,0 +1,8 @@
+corrino_sardaukar_bazooka
+ra1_soviets_dragunovantimaterialsniper
+ra1_soviets_rocketsoldier
+schwarzermond_lunarrocket
+scrin_disintegrator
+scrin_shock_trooper
+trooper
+ts_nod_rocketinfantry

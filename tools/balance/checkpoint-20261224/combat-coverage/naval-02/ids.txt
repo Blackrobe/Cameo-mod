@@ -1,0 +1,6 @@
+asianalliance_quasfrig
+cabal_lazerboat
+japan_japanesespeedboat
+td_nod_lasercorvette
+wc2_human_elven_destroyer
+wc2_orc_trolldestroyer

@@ -1,0 +1,1381 @@
+{
+ "cases": [
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "West",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 113000,
+   "hp_b": 168000,
+   "orientation": 1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "lynx",
+   "round": 1,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "East",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 113000,
+   "hp_b": 168000,
+   "orientation": -1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "lynx",
+   "round": 2,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "West",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 113000,
+   "hp_b": 168000,
+   "orientation": 1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "lynx",
+   "round": 3,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "East",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 113000,
+   "hp_b": 168000,
+   "orientation": -1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "lynx",
+   "round": 4,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "West",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 87000,
+   "hp_b": 168000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "lynx",
+   "round": 5,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "East",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 87000,
+   "hp_b": 168000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "lynx",
+   "round": 6,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "West",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 87000,
+   "hp_b": 168000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "lynx",
+   "round": 7,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 850,
+     "facing": "East",
+     "hp": 120000,
+     "id": "asianalliance_lynxtank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 87000,
+   "hp_b": 168000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "lynx",
+   "round": 8,
+   "spend_a": 1040,
+   "spend_b": 1070
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 113000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "launcher-screen",
+   "round": 9,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 113000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "launcher-screen",
+   "round": 10,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 113000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "launcher-screen",
+   "round": 11,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_as42",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 113000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "tkm",
+   "owner_b": "asianalliance",
+   "package": "as42",
+   "profile": "launcher-screen",
+   "round": 12,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 87000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "launcher-screen",
+   "round": 13,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 87000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "launcher-screen",
+   "round": 14,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 87000,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "launcher-screen",
+   "round": 15,
+   "spend_a": 1040,
+   "spend_b": 1040
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "ts_gdi_pitbull",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 87000,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "asianalliance",
+   "package": "pitbull",
+   "profile": "launcher-screen",
+   "round": 16,
+   "spend_a": 1040,
+   "spend_b": 1040
+  }
+ ],
+ "version": 1
+}

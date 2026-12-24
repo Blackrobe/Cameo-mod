@@ -1,0 +1,7 @@
+owner,faction,bot,role,x,y,unit,local_queue,tech,classic_upgrade_producer,start_cash,expected_cash,expected_units
+Multi0,cabal,False,paid,20,16,cabal_rocketcyborg,cabal_cyborgfactory,cabal_upgrade_darkarmament,cabal_radar,12345,8545,2
+Multi1,cabal,False,control,76,16,cabal_rocketcyborg,cabal_cyborgfactory,cabal_upgrade_darkarmament,cabal_radar,12345,11045,2
+Multi2,ts_gdi,False,paid,20,48,ts_gdi_lightinfantry,ts_gdi_barracks,ts_gdi_upgrade_seretraining,ts_gdi_radar,12345,7105,2
+Multi3,ts_gdi,False,control,76,48,ts_gdi_lightinfantry,ts_gdi_barracks,ts_gdi_upgrade_seretraining,ts_gdi_radar,12345,12105,2
+Multi4,ts_nod,False,paid,20,80,ts_nod_attackbuggy,ts_nod_warfactory,ts_nod_upgrade_mobilityspecialization,ts_nod_radar,12345,7945,2
+Multi5,ts_nod,False,control,76,80,ts_nod_attackbuggy,ts_nod_warfactory,ts_nod_upgrade_mobilityspecialization,ts_nod_radar,12345,11445,2

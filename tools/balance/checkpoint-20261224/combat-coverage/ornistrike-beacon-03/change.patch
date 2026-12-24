@@ -1,0 +1,10 @@
+--- a/mods/cameo/ContentPacks/D2k/Atreides/yaml/buildings.yaml
++++ b/mods/cameo/ContentPacks/D2k/Atreides/yaml/buildings.yaml
+@@ -320,6 +320,7 @@
+ 		DisplayBeacon: True
+ 		BeaconPosters:
+ 			1: airstrike
++		ClockSequence: clock
+ 		AllowMultiple: False
+ 		DisplayRadarPing: True
+ 		CameraActor: camera

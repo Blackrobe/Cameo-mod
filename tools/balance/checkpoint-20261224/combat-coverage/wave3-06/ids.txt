@@ -1,0 +1,6 @@
+ra1_allies_mediumtank
+scrin_devourer_tank
+td_gdi_battletank
+td_nod_lighttank
+ts_gdi_titan
+ts_gdi_titanmkii

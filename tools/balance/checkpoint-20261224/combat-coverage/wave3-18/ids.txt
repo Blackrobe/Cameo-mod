@@ -1,0 +1,6 @@
+corrino_sardaukar_javelin
+harkonnen_buzzsaw
+ordos_lasertank
+scrin_annihilator_tripod
+scrin_reaper_tripod
+scrin_shock_trooper_blink_pack

@@ -1,0 +1,21 @@
+--- a/mods/cameo/ContentPacks/TiberianSun/CABAL/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/TiberianSun/CABAL/yaml/infantry.yaml
+@@ -150,7 +150,7 @@
+ 	Inherits@Template: ^AntiTankAntiAirInfantryTemplate
+ 	Inherits@EXPERIENCE: ^TSGainsExperienceTD
+ 	Inherits@decoration: ^CABALRankDecoration
+-	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
++	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+ 	Inherits@MC: ^MCImmune
+ 	Inherits@HackableRobot: ^HackableRobot
+ 	Inherits@DECORATIONS: ^InfantryExperienceHospitalHazmatOverrides
+@@ -162,6 +162,9 @@
+ 	Inherits@RECLAMATION: ^CabalUpgradeReclamationProtocols
+ 	Inherits@OVERCHARGE: ^CabalUpgradeOverchargedServos
+ 	Inherits@VehicleTurnRateInfantry: ^VehicleTurnRateInfantry
++	AutoTargetPriority@AIR:
++		ValidTargets: Air
++		InvalidTargets: NoAutoTarget
+ 	Armor:
+ 		Type: Flak
+ 		-RequiresCondition:

@@ -1,0 +1,6 @@
+ra2_allies_sniper
+ra2_soviets_flaktrooper
+td_gdi_heavysniper
+terran_madcap
+terran_marine
+yuri_gatlingtrooper

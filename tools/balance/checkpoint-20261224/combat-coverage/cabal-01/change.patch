@@ -1,0 +1,19 @@
+--- a/mods/cameo/ContentPacks/TiberianSun/CABAL/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/TiberianSun/CABAL/yaml/infantry.yaml
+@@ -150,7 +150,7 @@
+ 	Inherits@Template: ^AntiTankAntiAirInfantryTemplate
+ 	Inherits@EXPERIENCE: ^TSGainsExperienceTD
+ 	Inherits@decoration: ^CABALRankDecoration
+-	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
++	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+ 	Inherits@MC: ^MCImmune
+ 	Inherits@HackableRobot: ^HackableRobot
+ 	Inherits@DECORATIONS: ^InfantryExperienceHospitalHazmatOverrides
+@@ -1028,6 +1028,7 @@
+ cabal_dissolver:
+ 	Inherits: ^Soldier
+ 	Inherits@Template: ^HeavyInfantryTemplate
++	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+ 	Inherits@Cyborg: ^TSCyborgs
+ 	Inherits@CyberneticPlating: ^CabalUpgradeCyberneticPlating
+ 	Inherits@OVERCHARGE: ^CabalUpgradeOverchargedServos

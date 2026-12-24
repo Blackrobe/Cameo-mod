@@ -1,0 +1,9 @@
+asianalliance_lsub
+naxis_tuboat
+ra1_soviets_submarine
+ra2sub
+td_nod_attacksubmarine
+ts_nod_rayboat
+ts_nod_submarine
+wc2_human_gnomish_submarine
+wc2_orc_giant_turtle

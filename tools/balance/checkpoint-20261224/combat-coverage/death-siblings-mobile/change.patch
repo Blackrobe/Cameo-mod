@@ -1,0 +1,26 @@
+--- a/mods/cameo/ContentPacks/D2k/Ordos/yaml/sequences.yaml
++++ b/mods/cameo/ContentPacks/D2k/Ordos/yaml/sequences.yaml
+@@ -982,6 +982,10 @@
+ 	die2:
+ 		Scale: 1
+ 		Start: 181
++	die3:
++		Scale: 1
++		Start: 181
++		Length: 15
+ 	shoot:
+ 		Scale: 1
+ 		Start: 196
+--- a/mods/cameo/sequences/tiberiansun.yaml
++++ b/mods/cameo/sequences/tiberiansun.yaml
+@@ -100,6 +100,10 @@
+ 	Inherits: ^TSBasicInfantry
+ 	Defaults:
+ 		Filename: ts_nod_engineer_altengi.shp
++	die3:
++		Start: 149
++		Length: 15
++		ShadowStart: 441
+ 	icon:
+ 		Filename: ts_gdi_engineer_icon.shp
+ 

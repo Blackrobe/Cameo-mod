@@ -1,0 +1,242 @@
+"""Bound the engine's recorded units, owners, trials and initial/final stats to the preselected questions.
+Read-only with respect to gameplay, worker records and the roster. A matching result is a lead only.
+"""
+from review_receipts10 import partial_info,partial_data
+import argparse,collections as co,csv,hashlib,json,re
+from pathlib import Path
+from datetime import datetime,timezone
+HERE=Path(__file__).resolve().parent
+EV=HERE.parent
+SRC=EV/'combat-coverage'
+HAR=EV/'harness'
+def require(q,s):
+ if not q:raise ValueError(str(s))
+def h(b):return hashlib.sha256(b).hexdigest()
+def fh(f):return h(f.read_bytes())
+def text(f):return f.read_text(encoding='utf-8-sig')
+def rows(f):
+ with f.open(encoding='utf-8-sig',newline='') as fd:return list(csv.DictReader(fd))
+def load(f):return json.loads(f.read_bytes())
+def canonical(x):return h(json.dumps(x,sort_keys=True,separators=(',',':')).encode())
+def dump(f,x):
+ with f.open('x',encoding='utf-8') as fd:json.dump(x,fd,indent=2)
+def csvdump(f,t):
+ with f.open('x',encoding='utf-8',newline='') as fd:
+  if t:
+   w=csv.DictWriter(fd,fieldnames=list(t[0]))
+   w.writeheader();w.writerows(t)
+SOURCES={'primary':'cefb6e0d2e32ba837506e544ba8a0b9eec38e698eaec17d31e09343e73c2224f','confirmation':'b556718999cc0806453b9abc7f142629ef65af4d7cf18aa401aed69a929e1842'}
+VERSIONS={r['name']:r for r in load(HERE/'wave2-grouping-verification.json')}
+FROZEN=EV/'roster-start-d3b167a46a47.csv'
+require(fh(FROZEN).startswith('d3b167a46a47'),'roster')
+actors={a['actor_id']:a for a in rows(FROZEN)}
+def meters(path,trial,plan,ref,stage,rules,expect_trace=False):
+ setup=load(path/'setup.json'); idx=setup['batch']
+ rcp=load(path/'receipt.json')
+ require(setup['plan_sha256']==canonical(plan),'wrong plan')
+ require(setup['rooms']==1 and setup['rules_hash']==rules and setup['dll_hash']=='9f4cb527adc373cc668de9bffcc29beecaed9e79cbd0c40e14ea1dafe8902ac9','runtime change')
+ req=plan['batches'][idx]
+ prefix=partial_info(path)
+ require(req['index']==idx and req['mixed'] and len(req['records'])==trial['rounds']+trial.get('held_rounds',0),'batch mismatch')
+ mdir=path/'variants/cameo_unit_arena'
+ luacode=text(mdir/'test.lua').splitlines()
+ inputs=load(path/'fixtures.json')
+ caseindex=2 if expect_trace else 1
+ require(luacode[caseindex].startswith('local cases = '),'missing scripted cases')
+ fixtures=json.loads(luacode[caseindex].split(' = ',1)[1].translate(str.maketrans('{}','[]')))
+ tick_limit=2000 if stage=='corrino-extended-01' and '2000-seed-' in path.name else 1250
+ if expect_trace:
+  template=text(mdir/'test.lua').replace(luacode[caseindex],'local cases = FIXTURES')
+  if tick_limit!=1250:
+   require(template.count('t>=2000')==2 and 't>=1250' not in template,'unverified extended cap')
+   template=template.replace('local phase=(t>=2000 and a>0 and b>0)', 'local phase=t>=1250').replace('t>=2000','t>=1250')
+   template=template.replace('print("TRACE_CAP "..ix..",2000"); ','').replace('print("TRACE_FINAL_STATUS "..ix..","..phase..",2000,"..t..","..a..","..b); ','')
+  require(h(template.encode())=='d26796c3b2e89e680626c5b7b1b293d5e300acb1c0155b80c0cc62338476d81a','unexpected pursuit template')
+  require([f[:12]for f in fixtures]==inputs,'non-stance rows differ')
+  if stage=='corrino-01':require(fixtures==[v+['AttackAnything','Defend']for v in inputs],'Corrino treatment changed')
+ else:
+  require(h('\n'.join(luacode[2:]).encode())=='c211cf4ccdf4704eda3e47468e91d0c750e9f2c6ceac32147e907f22bfd37e9d','changed pilot')
+  require(fixtures==inputs,'different script cases')
+ log=Path(rcp['support'])/'Logs/lua.log'
+ require(log.resolve().is_relative_to(path.resolve()) and fh(log)==rcp['lua_sha256'],'log')
+ s=text(log)
+ owners=re.findall(r'(?m)^OWNER_OK (\d+),(\w+),(\w+)$',s)
+ events=[list(map(int,t.split(','))) for t in re.findall(r'(?m)^BATCH_END ([0-9,-]+)$',s)]
+ starts=[list(map(int,t.split(','))) for t in re.findall(r'(?m)^BATCH_INIT ([0-9,-]+)$',s)]
+ clean=[list(map(int,t.split(','))) for t in re.findall(r'(?m)^BATCH_CLEAN ([0-9,-]+)$',s)]
+ require(len(clean)==len(fixtures)+1,'incomplete clearing')
+ if tick_limit==2000:
+  require([int(a) for a in re.findall(r'(?m)^TRACE_CAP (\d+),2000$',s)]==list(range(1,49)),'missing cap confirmation')
+  tr=re.findall(r'(?m)^TRACE_FINAL_STATUS (\d+),(END|TIMEOUT),2000,(\d+),(\d+),(\d+)$',s)
+  require(len(tr)==len(events)==48,'terminal state')
+  for t,ft in zip(tr,events,strict=True):
+   i,phase,ticks,a,b=t
+   require(list(map(int,[i,ticks,a,b]))==[ft[0],ft[1],ft[2],ft[4]] and (phase=='TIMEOUT')==bool(ft[2] and ft[4]),'inconsistent terminal state')
+ for j,(n,a,b,c,d) in enumerate(clean,1):
+  require(n==j and b-a>=5 and c==d==0,'uncleared room')
+  if j>1:require(a-clean[j-2][2]-events[j-2][1]>=245,'truncated cleanup guard')
+ agents={}
+ for block in re.split(r'(?m)^\tPlayerReference@',text(mdir/'map.yaml'))[1:]:
+  key=block.split(':',1)[0]
+  agents[key]=dict(re.findall(r'(?m)^\t\t(\w+): (.+)$',block))
+ record_file=path/'actor_receipts.json'
+ if prefix:
+  limit,hazard,pack=prefix
+  require(trial['rounds']==limit and trial['held_rounds']==144-limit and trial['phase']=='role trial (prefix only)' and req['records'][limit]['actor_id']==hazard,'prefix')
+  require(len(starts)==len(events)==len(owners)==len(fixtures)==144,'original game shape')
+  fixtures,owners,starts,events=(v[:limit] for v in (fixtures,owners,starts,events))
+  req=dict(req,records=req['records'][:limit])
+  records,trace=partial_data(path)
+ else:
+  records=load(record_file);trace=fh(record_file)
+ checks=[]
+ for i,(raw,x,fix,owner,initial,final) in enumerate(zip(req['records'],records,fixtures,owners,starts,events,strict=True),1):
+  require(all(x[k]==v for k,v in raw.items()),'planned row differs')
+  a,b=x['actor_id'],x['opponent'];l,r=x['owner_factions']
+  require(owner==(str(i),l,r) and fix[8:12]==['ArenaA_'+l,'ArenaB_'+r,l,r],'owner')
+  for team,enemy,side in ((fix[8],fix[9],l),(fix[9],fix[8],r)):
+   z=agents[team];require(z['Name']==team and z['Faction']==side and z['LockFaction']=='True' and enemy in re.split(r',\s*',z['Enemies']),'unverified owner or opponent relation')
+  n,t,u,hp,v,ohp,fh1,fh2,fl1,fl2=final
+  require(i==initial[0]==n and (x['kind']=='air')==(initial[5]>0) and (x['enemy_kind']=='air')==(initial[6]>0),'start elevation')
+  require(0<t<=tick_limit and all(tk==-1 or 0<tk<=t for tk in (fh1,fh2,fl1,fl2)),('event timing',final))
+  win=('timeout' if u and v else 'won' if u else 'lost' if v else 'mutual')
+  require(not (win=='timeout' and t!=tick_limit),'truncated encounter')
+  expected=dict(round=i,ticks=t,survived=u,hp=hp,enemy_survived=v,enemy_hp=ohp,first_hurt=fh1,enemy_first_hurt=fh2,first_loss=fl1,enemy_first_loss=fl2,hp_pct=round(100*hp/initial[2],3),enemy_hp_pct=round(100*ohp/initial[4],3),outcome=win)
+  if tick_limit==2000:expected.update(cap_ticks=2000,final_status='timeout' if win=='timeout'else 'elimination')
+  require(x['result']==expected,('raw mismatch',i,expected,x['result']))
+  if x['role']=='control' and (a,b,x['role']) not in ref:continue
+  key=(a,b,x['role']);q=ref[key]
+  for id,qty,cost,life,who in [(a,x['count'],x['cost'],x['hp'],l),(b,x['enemy_count'],x['enemy_cost'],x['enemy_hp'],r)]:
+   z=actors[id];cap=z['build_limit']
+   require(who in z['factions'].split('|') and int(z['cost'])==cost and int(z['hp'])==life and (not cap.isdigit() or not int(cap) or int(cap)>=qty),'unit identity '+id)
+  spend=x['count']*x['cost']; opp=x['enemy_count']*x['enemy_cost']
+  require([x['count'],x['enemy_count'],spend,opp]==[int(q[k]) for k in ('subject_count','opponent_count','subject_spend','opponent_spend')],'budget change')
+  require(min(spend,opp)>0 and 100*abs(spend-opp)<=5*min(spend,opp),'budget')
+  checks.append(dict(stage=stage,batch=idx,seed=setup['seed'],round=i,actor_id=a,opponent=b,role=x['role'],group=q['category'],gap=x['gap'],orientation=x['orientation'],outcome=win,margin_pct=round(expected['hp_pct']-expected['enemy_hp_pct'],3),spend=spend,opponent_spend=opp,ticks=t,first_hit_received=fh1,first_hit_inflicted=fh2,source_sha256=trace,log_sha256=rcp['lua_sha256']))
+ return checks,dict(path=trial['path'],sha256=trace,stage=stage,idx=idx,n=len(records),grid=len(checks),withheld_tail=trial.get('held_rounds',0),seconds=trial['seconds'],fight_ticks=sum(e[1] for e in events),game_ticks=clean[-1][2],last=trial['end_utc'])
+
+from review_receipts11 import arena
+import os
+assert __debug__
+CONFIG={
+'default-01':('7d82803826526c36b0ed216aa5939c4092817865eb641f08276c7655eb23bae7','be353067ecbc39957030f3addf109508c2d74715befbcbd13a74294712171d74',None),
+'calibration-01':('a834dc3a7ad8e1130e96e076a5fb3e7c184657bed88bcc1c0804841468ca4300','c7e1ea6fc895315aa82a9859efff1503c5fb1e74e476f50f4f4b9b5970a6c812',None),
+'calibration-02':('9b3cb695d8e20423fc45cebff4f2047ba89b06ac9ba68e8297745cb64d171d8e','08da5897ed5f1ee1aede1f58ba3ec661bd9d172bd503614b119a2b8d68a2a823',None),
+'corrino-01':('fbff7241b77ec8b506e3872fb8ffa31b80927ff054b946cc37020cd4c803118a','dbfe6aa732918a6a3aa6a8408a53b385905c2aac2b11c2d3aa035e2561137681','corrino-01-local'),
+'td-scout-01':('2fca1ed889bf7c217c9c43448591d3ecd4819e2b47ea6d9d0737f332b866b38a','78c2a1c64c000ddbdec23a023eff3c8fcd5f06f3a075d5005a1452fee1c7b0a8','td-scout-01')}
+PREFLIGHT5={
+ 'wave3-01':('143029cf440c37f4c756','9152f0cb4495112b9b8b','3cdee0f405b1ed701e5b7adf616387e9',None),
+ 'wave3-02':('f02ad17775f851ce205a','0109e4ba0f579aa3c2d9','d69386071b86c9eb18aa5f65',None),
+ 'wave3-03':('b52d29a1ad497d959194','9e9bc25d89ae8119b595','a4e824628e8cf10d26561ff',None),
+ 'corrino-extended-01':('47deee64c9b27a67e21e','98bda81725fb2bb93703','fb532831804a926fec3288f032a6','corrino-01-local'),
+}
+for name,(p_sha,m_sha,t_sha,intake_key) in PREFLIGHT5.items():
+ f=SRC/name;mp=HAR/(name+'-mixed-plan')/'plan.json'
+ if name!=__import__('sys').argv[1]:continue
+ require(fh(f/'pairs.csv').startswith(p_sha) and fh(f/'stances.csv').startswith(t_sha),'preflight drift '+name)
+ mp_plan=load(mp);mp_claim=mp_plan.pop('sha256');require(mp_claim==canonical(mp_plan) and mp_claim.startswith(m_sha),'preflight plan changed '+name)
+ CONFIG[name]=(fh(f/'pairs.csv'),mp_claim,intake_key)
+ROOT=Path.home()/'repo/Cameo-mod'
+def inspect(tree):
+ require(tree.resolve().is_relative_to(HAR),'harness runtime')
+ dll=hashlib.sha256();yaml=hashlib.sha256();files={}
+ for src in sorted((ROOT/'mods/cameo').rglob('*.yaml')):
+  rel=src.relative_to(ROOT/'mods/cameo')
+  if rel.parts[0]=='maps':continue
+  f=tree/'mods/cameo'/rel; data=f.read_bytes()
+  yaml.update(rel.as_posix().encode()+b'\0'+data)
+  files[f.relative_to(tree).as_posix()]=h(data)
+ for f in sorted(tree.glob('OpenRA*.dll')):
+  dll.update(f.name.encode()+b'\0'+f.read_bytes())
+ for z in ['OpenRA.exe','mods/cameo-dev/mod.yaml']:files[z]=fh(tree/z)
+ return yaml.hexdigest()[:16],dll.hexdigest(),files
+def main(source,folder,tag,arm):
+ for s in (folder,tag):require(re.fullmatch('[A-Za-z0-9_-]+',s),'tag')
+ base=HERE/tag;path=HAR/folder
+ require(not base.exists(),'tag exists')
+ a,b,intake=CONFIG[source];wanted=SRC/source/'pairs.csv';pf=HAR/(source+('-mixed-plan-v2' if source=='default-01'else '-mixed-plan'))/'plan.json'
+ require(fh(wanted)==a,'source changed')
+ q=rows(wanted);ref={(x['actor_id'],x['opponent'],x['role']):x for x in q}
+ plan=load(pf); require(plan.pop('sha256')==canonical(plan)==b and len(plan['batches'])==1 and not plan['skipped'],'plan changed')
+ require(len(ref)==len(q)==len(plan['batches'][0]['records'])//4,'duplicate questions')
+ setup=load(path/'setup.json');rec=load(path/'receipt.json')
+ if source=='corrino-extended-01' and '2000-seed-' in folder:
+  import copy
+  launch=load(path/'launch-preflight.json'); prior=HAR/'corrino-extended-01-candidate-seed-880201'; prior_setup=load(prior/'setup.json');sourceproof=load(HAR/(prior.name+'.provenance.json'))
+  require(setup['cap_ticks']==launch['cap_ticks']==2000 and launch['record_caps']==[2000] and launch['source_plan_sha256']==b==prior_setup['plan_sha256'],'timer provenance')
+  require(launch['seed']==setup['seed']==prior_setup['seed']==880201 and setup['fixtures_sha256']==prior_setup['fixtures_sha256'],'seed or cases')
+  for k in ['rules_hash','dll_hash']:require(launch[k]==setup[k]==prior_setup[k]==sourceproof[k],k)
+  before=copy.deepcopy(plan);before['cap_ticks']=2000;before['source_plan_sha256']=b
+  for row in before['batches'][0]['records']:row['cap_ticks']=2000
+  pf=HAR/'corrino-extended-01-2000-plan/plan.json';plan=load(pf);b=plan.pop('sha256')
+  require(before==plan and canonical(plan)==b==launch['plan_sha256']==setup['plan_sha256'],'non-timing intervention')
+  require(h(text(path/'variants/cameo_unit_arena/test.lua').encode())==launch['test_lua_sha256'],'render')
+  require('corrino-01-candidate-dev-v2' in text(HAR/'run_corrino_2000.py') and Path(sourceproof['runtime'])==HAR/'corrino-01-candidate-dev-v2','dev mismatch')
+  proof=dict(launch,batch=setup['batch'],runtime=sourceproof['runtime'])
+ else:proof=load(HAR/(folder+'.provenance.json'))
+ if 'batch'not in proof:
+  require(source in PREFLIGHT5 and setup['batch']==0 and len(plan['batches'])==1 and Path(proof['plan_dir'])==pf.parent and proof['rounds']==len(plan['batches'][0]['records']) and proof.get('rng_orders_added',False) is False,'single plan proof')
+  proof['batch']=0
+ require(proof['plan_sha256']==b and all(proof[k]==setup[k] for k in ['batch','plan_sha256','rules_hash','dll_hash','seed']),'run mismatched')
+ dev=Path(proof['runtime']); stable=HAR/'lean-baseline';yr,dr,starter=inspect(stable)
+ require(yr=='d9bca9e2fa09800d','reference drift')
+ expect_trace=arm in ('stance','candidate-stance')
+ if arm in ('baseline','stance'):require(dev==stable,'wrong baseline runtime');rules,dll,files=yr,dr,starter;delta={};refhash=None
+ else:
+  require(bool(intake),'unexpected change')
+  sourceproof=HERE/'intake'/intake/'proposed.json';refhash=fh(sourceproof)
+  changes=load(sourceproof)['paths'];rules,dll,files=inspect(dev)
+  delta={k:dict(before=starter.get(k),after=files.get(k)) for k in sorted(set(files)|set(starter)) if files.get(k)!=starter.get(k)}
+  require(delta==changes,'runtime differs from frozen candidate')
+ require(setup['rules_hash']==rules and setup['dll_hash']==dr==dll,'runtime does not match')
+ emitted,n,clash,special,exc,reps=arena(path,'harness',actors,set())
+ require(not any([clash,special,exc,reps]),(clash,special,exc,reps))
+ trial=dict(path=str(path.relative_to(EV)),rounds=n,seconds=rec['active_seconds'],end_utc=rec['ended_utc'])
+ checks,pkg=meters(path,trial,plan,ref,source,rules,expect_trace)
+ require(len(checks)==4*len(q),'missing questions')
+ pairs=[]
+ for key,question in ref.items():
+  each=[x for x in checks if (x['actor_id'],x['opponent'],x['role'])==key]
+  require(len(each)==4 and {(x['gap'],x['orientation'])for x in each}=={(4,1),(4,-1),(12,1),(12,-1)},'mirrors')
+  m=[x['margin_pct'] for x in each];oc=co.Counter(x['outcome'] for x in each)
+  pairs.append(dict(subject=key[0],target=key[1],role=key[2],kind=question['category'],spend=each[0]['spend'],enemy_spend=each[0]['opponent_spend'],won=oc['won'],lost=oc['lost'],timeout=oc['timeout'],mutual=oc['mutual'],minimum_hp_margin=min(m),max_hp_margin=max(m),max_ticks=max(x['ticks'] for x in each),rounds='|'.join(str(x['round']) for x in each)))
+ if expect_trace:
+  logs=Path(rec['support'])/'Logs/lua.log'
+  raw=text(logs)
+  active={};defaults={}
+  for i,team,idx,native,actual in re.findall(r'(?m)^TRACE_STANCE (\d+),([AB]),(\d+),(\w+),(\w+)$',raw):
+   key=(int(i),team,int(idx))
+   require(key not in active,'duplicate actor stance')
+   active[key]=(native,actual)
+  for i,team,idx,native in re.findall(r'(?m)^TRACE_NATIVE_STANCE (\d+),([AB]),(\d+),(\w+)$',raw):
+   key=(int(i),team,int(idx))
+   require(key not in defaults,'duplicate native stance')
+   defaults[key]=native
+  require(active and set(defaults)==set(active),'incomplete stances')
+  sidefile=SRC/source/'stances.csv'
+  instructions={(r['actor_id'],r['opponent'],r['role']):r for r in rows(sidefile)}if sidefile.exists()else None
+  if instructions and source=='default-01':require(fh(sidefile)=='40344512e085f93640738485f0e5e44a5a9fcc5f4bb5c30319069feafcd52fde','revised stance manifest')
+  expected_stances=0
+  rendered=json.loads(text(path/'variants/cameo_unit_arena/test.lua').splitlines()[2].split(' = ',1)[1].translate(str.maketrans('{}','[]')))
+  for i,(r,z,t)in enumerate(zip(plan['batches'][0]['records'],rendered,checks,strict=True),1):
+   if instructions:
+    v=instructions[r['actor_id'],r['opponent'],r['role']]
+    aim=[v['subject_stance'],v['opponent_stance']]
+    require(z[12:]==aim and [r['subject_stance'],r['opponent_stance']]==aim and v['case']==r['stance_case'],'stance fixture mismatch')
+   else:require(source=='corrino-01' and z[12:]==['AttackAnything','Defend'],'wrong custom fixture');aim=['AttackAnything','Defend']
+   for label,num,kind,want in (('A',z[1],z[6],aim[0]),('B',z[3],z[7],aim[1])):
+    if kind=='fixed':
+     require(want=='fixed','fixed mismatch');continue
+    for j in range(1,num+1):
+     expected_stances+=1;key=(i,label,j);native,actual=active[key]
+     require(defaults[key]==native and actual==want and (want!='AttackAnything' or native==want),'native order mismatch')
+   t.update(subject_stance=aim[0],opponent_stance=aim[1])
+  require(len(active)==expected_stances,'missing/excess stance receipts')
+  pkg['checked_stances']=expected_stances
+  pkg['stance_source']=fh(sidefile) if instructions else 'Corrino only, AttackAnything against Defend'
+ base.mkdir()
+ csvdump(base/'rounds.csv',checks);csvdump(base/'pairs.csv',pairs)
+ dump(base/'proof.json',dict(asof=datetime.now(timezone.utc).isoformat(),arm=arm,plan=b,questions=a,engine=dll,rules=rules,files=len(files),file_delta=delta,intake=refhash,seed=setup['seed'],fixtures=setup['fixtures_sha256'],map=setup['map_hashes'],pack=pkg,source=source,log=rec['lua_sha256'],rounds=fh(base/'rounds.csv'),pairs=fh(base/'pairs.csv'),limits='Verified comparisons only. Disabled opponents may be controls, not price evidence. No full-game, visual or owner sign-off.'))
+ print(tag,source,arm,fh(base/'proof.json'),len(pairs),'pairs',n,'rounds',len(delta),'changed files',pkg['seconds'],'s')
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('source',choices=CONFIG);p.add_argument('folder');p.add_argument('tag');p.add_argument('arm',choices=['baseline','candidate','stance','candidate-stance']);main(**vars(p.parse_args()))

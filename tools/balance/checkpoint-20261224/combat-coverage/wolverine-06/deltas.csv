@@ -1,0 +1,2 @@
+actor_id,trait,weapon,trial,valid_class,targets,warhead,diff,alternate,guards
+ts_gdi_wolverine,Armament@PRIMARY,TSAssaultCannon,TSAssaultCannon_w06,Infantry,"Enemy Infantry excluding Air, Water, Structure, Vehicle",Warhead@Bullet_Medium_Flat,Flak 160 to 320,TSAssaultCannonSonic,"No upgrade/rank definition, price, health, armor, priority, range, reload, projectile, percentage, secondary, splash or other weapon edits. Base active rank multipliers still scale its field weapon."

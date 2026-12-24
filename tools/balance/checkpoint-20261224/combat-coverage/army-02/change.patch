@@ -1,0 +1,61 @@
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
+@@ -551,11 +551,16 @@
+ # Field gun only. Keep the garrison's firing profile unchanged.
+ armymen_machinegunner_field:
+ 	Inherits: armymen_machinegunner_machinegun
++	ReloadDelay: 14
++	Burst: 3
++	BurstDelays: 2
++	Warhead@Concrete:
++		Damage: 12
+ 	Warhead@Bullet_Medium_Flat:
+-		Versus:
+-			None: 220
+-			Flak: 220
+-			Scout: 70
++		InvalidTargets: Air, Infantry
++		Damage: 5160
++		Versus:
++			Scout: 50
+ 			Light: 46
+ 			Medium: 20
+ 			Heavy: 15
+@@ -566,6 +571,37 @@
+ 			Medium: 3
+ 			Heavy: 2
+ 			Superheavy: 1
++	Warhead@Infantry: AreaDamage
++		ValidTargets: Infantry
++		InvalidTargets: Air
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 5
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		Damage: 12000
++		Range: 0, 448, 736, 1088
++		Falloff: 100, 100, 35, 0
++		Versus:
++			None: 190
++			Flak: 190
++			Plate: 65
++			Heroic: 38
++			Scout: 20
++			Light: 20
++			Medium: 9
++			Heavy: 7
++			Superheavy: 5
++			CyborgLight: 63
++			CyborgMedium: 50
++			CyborgHeavy: 44
++			CyborgHeroic: 30
++			AntiAirInfantry: 75
++			Shield: 65
++			HAZMAT: 43
++			COMPOSITE: 18
++			BLAST: 29
++			REFLECTOR: 30
++			ARMOR: 30
+ 
+ armymen_glass_laser:
+ 	Inherits@roleflat: ^Warhead_Laser_Heavy_Flat

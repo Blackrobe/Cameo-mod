@@ -1,0 +1,6 @@
+ra1_allies_chronotank
+ra1_soviets_mammothtank
+td_gdi_mammothtank
+td_gdi_predatortank
+ts_gdi_disruptor
+ts_gdi_zonetrooper

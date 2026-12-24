@@ -1,0 +1,6 @@
+actor_id,opponent,role,case,subject_stance,opponent_stance,baseline,rounds,control_sha256,control_seed,subject_spend,opponent_spend,control_wins,control_timeouts,control_own_hp_floor,control_enemy_hp_floor
+cabal_heavyreaper,td_gdi_humvee,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,3300,3360,,,,
+cabal_heavyreaper,td_nod_lighttank,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,6600,6510,,,,
+cabal_heavyreaper,ts_gdi_titan,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,4950,4750,,,,
+cabal_heavyreaper,army_bazooka,counter,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,4950,4840,,,,
+cabal_heavyreaper,td_gdi_orca,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,3300,3400,,,,

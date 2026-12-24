@@ -1,0 +1,10 @@
+ra1_allies_reconranger
+scrin_gun_walker
+td_gdi_minigunner
+td_nod_minigunner
+tkm_rocketeer
+tkm_technical
+ts_gdi_lightinfantry
+ts_gdi_wolverine
+ts_gdi_wolverinemkii
+ts_nod_attackbuggy

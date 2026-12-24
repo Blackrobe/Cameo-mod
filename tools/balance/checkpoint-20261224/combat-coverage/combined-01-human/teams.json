@@ -1,0 +1,2045 @@
+{
+ "cases": [
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 229000,
+   "hp_b": 232000,
+   "orientation": 1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-armor",
+   "round": 1,
+   "spend_a": 2160,
+   "spend_b": 2140
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 229000,
+   "hp_b": 232000,
+   "orientation": -1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-armor",
+   "round": 2,
+   "spend_a": 2160,
+   "spend_b": 2140
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 229000,
+   "hp_b": 232000,
+   "orientation": 1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-armor",
+   "round": 3,
+   "spend_a": 2160,
+   "spend_b": 2140
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 229000,
+   "hp_b": 232000,
+   "orientation": -1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-armor",
+   "round": 4,
+   "spend_a": 2160,
+   "spend_b": 2140
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 229000,
+   "hp_b": 260000,
+   "orientation": 1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-screen",
+   "round": 5,
+   "spend_a": 2160,
+   "spend_b": 2150
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 229000,
+   "hp_b": 260000,
+   "orientation": -1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-screen",
+   "round": 6,
+   "spend_a": 2160,
+   "spend_b": 2150
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 229000,
+   "hp_b": 260000,
+   "orientation": 1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-screen",
+   "round": 7,
+   "spend_a": 2160,
+   "spend_b": 2150
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 229000,
+   "hp_b": 260000,
+   "orientation": -1,
+   "owner_a": "asianalliance",
+   "owner_b": "ts_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-screen",
+   "round": 8,
+   "spend_a": 2160,
+   "spend_b": 2150
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 45,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 229000,
+   "hp_b": 327000,
+   "orientation": 1,
+   "owner_a": "asianalliance",
+   "owner_b": "td_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-td",
+   "round": 9,
+   "spend_a": 2160,
+   "spend_b": 2180
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 51,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 229000,
+   "hp_b": 327000,
+   "orientation": -1,
+   "owner_a": "asianalliance",
+   "owner_b": "td_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-td",
+   "round": 10,
+   "spend_a": 2160,
+   "spend_b": 2180
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 41,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 110,
+     "facing": "West",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 229000,
+   "hp_b": 327000,
+   "orientation": 1,
+   "owner_a": "asianalliance",
+   "owner_b": "td_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-td",
+   "round": 11,
+   "spend_a": 2160,
+   "spend_b": 2180
+  },
+  {
+   "a": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 24000,
+     "id": "asianalliance_militia",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 46
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 17000,
+     "id": "asianalliance_tankkiller",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "b": [
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 110,
+     "facing": "East",
+     "hp": 22000,
+     "id": "td_gdi_minigunner",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 229000,
+   "hp_b": 327000,
+   "orientation": -1,
+   "owner_a": "asianalliance",
+   "owner_b": "td_gdi",
+   "package": "asianalliance",
+   "profile": "ordinary-td",
+   "round": 12,
+   "spend_a": 2160,
+   "spend_b": 2180
+  }
+ ],
+ "version": 1
+}

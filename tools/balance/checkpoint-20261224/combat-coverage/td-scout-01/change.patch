@@ -1,0 +1,179 @@
+--- a/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/infantry.yaml
+@@ -31,7 +31,7 @@
+ 		Queue: Infantry, RAInfantry
+ 		Description: actor_e1.description
+ 	Armament@PRIMARY:
+-		Weapon: td_gdi_minigunner_minigun
++		Weapon: td_gdi_minigunner_minigun_field
+ 		RequiresCondition: !td_gdi_upgrade_armorpiercingbullets
+ 	Armament@GARRISONED:
+ 		Name: garrisoned
+@@ -52,6 +52,8 @@
+ 
+ E1: #map import compatibility
+ 	Inherits: td_gdi_minigunner
++	Armament@PRIMARY:
++		Weapon: td_gdi_minigunner_minigun
+ 	Buildable:
+ 		Description: Basic infantry unit.\n  Strong vs Infantry\n  Weak vs Vehicles
+ 		-Queue:
+--- a/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/weapons.yaml
+@@ -802,6 +802,37 @@
+ 	Report: mgun11.aud
+ 	Warhead@Bullet_Light:
+ 		Damage: 4698
++		InvalidTargets: Infantry
++	Warhead@MountedGun: AreaDamage
++		ValidTargets: Infantry
++		InvalidTargets: Air
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		Damage: 18500
++		Spread: 67
++		Falloff: 100, 0
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		Versus:
++			None: 105
++			Flak: 100
++			Plate: 75
++			Scout: 40
++			Light: 30
++			Medium: 20
++			Heavy: 17
++			Superheavy: 14
++			Heroic: 27
++			Shield: 35
++			HAZMAT: 25
++			COMPOSITE: 11
++			BLAST: 18
++			REFLECTOR: 18
++			ARMOR: 18
++			CyborgLight: 39
++			CyborgMedium: 29
++			CyborgHeavy: 24
++			CyborgHeroic: 20
+ td_gdi_humvee_machinegun_ap:
+ 	Inherits@wh: ^Warhead_Bullet_Medium
+ 	Inherits@proj: ^Projectile_Bullet_Medium
+@@ -813,6 +844,37 @@
+ 	Report: mgun11.aud
+ 	Warhead@Bullet_Medium:
+ 		Damage: 4698
++		InvalidTargets: Infantry
++	Warhead@MountedGun: AreaDamage
++		ValidTargets: Infantry
++		InvalidTargets: Air
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		Damage: 18500
++		Spread: 100
++		Falloff: 100, 0
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		Versus:
++			None: 105
++			Flak: 100
++			Plate: 85
++			Scout: 31
++			Light: 29
++			Medium: 23
++			Heavy: 19
++			Superheavy: 16
++			Heroic: 24
++			Shield: 38
++			HAZMAT: 25
++			COMPOSITE: 11
++			BLAST: 18
++			REFLECTOR: 18
++			ARMOR: 18
++			CyborgLight: 38
++			CyborgMedium: 31
++			CyborgHeavy: 27
++			CyborgHeroic: 20
+ 120mm:
+ 	Inherits@wh: ^Warhead_CannonHE_Medium
+ 	Inherits@proj: ^Projectile_Shell_Medium
+@@ -5082,6 +5144,14 @@
+ 		Damage: 400000
+ 	-Warhead@Tesla_Super_ExtraDamage:
+ 	-Warhead@Tesla_Heavy_ExtraDamage:
++td_gdi_minigunner_minigun_field:
++	Inherits: td_gdi_minigunner_minigun
++	Warhead@Bullet_Light:
++		Versus:
++			Scout: 32
++		PercentageVersus:
++			Scout: 3
++
+ td_gdi_minigunner_minigun:
+ 	Inherits@wh: ^Warhead_Bullet_Light
+ 	Inherits@proj: ^Projectile_Bullet_Light
+--- a/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/infantry.yaml
+@@ -33,7 +33,7 @@
+ 		Queue: Infantry, RAInfantry
+ 		Description: actor_e1.description
+ 	Armament@PRIMARY:
+-		Weapon: td_nod_minigunner_minigun
++		Weapon: td_nod_minigunner_minigun_field
+ 		RequiresCondition: !td_nod_upgrade_blackmarketupgrades
+ 	Armament@GARRISONED:
+ 		Name: garrisoned
+--- a/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/weapons.yaml
+@@ -224,6 +224,37 @@
+ 	Range: 4263
+ 	Warhead@Bullet_Light:
+ 		Damage: 3896
++		InvalidTargets: Infantry
++	Warhead@MountedGun: AreaDamage
++		ValidTargets: Infantry
++		InvalidTargets: Air
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		Damage: 18000
++		Spread: 67
++		Falloff: 100, 0
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		Versus:
++			None: 105
++			Flak: 100
++			Plate: 75
++			Scout: 34
++			Light: 26
++			Medium: 17
++			Heavy: 15
++			Superheavy: 12
++			Heroic: 23
++			Shield: 30
++			HAZMAT: 21
++			COMPOSITE: 9
++			BLAST: 15
++			REFLECTOR: 15
++			ARMOR: 15
++			CyborgLight: 33
++			CyborgMedium: 24
++			CyborgHeavy: 21
++			CyborgHeroic: 17
+ 
+ 	BurstDelays: 5
+ 	Report: mgun11.aud
+@@ -4156,6 +4187,14 @@
+ 
+ # CLASSIC-RIFLE FAMILY (Formula v2 scout conversion 2026-07-19): Nod
+ # minigunner â€” burst 4, snappier rattle, shorter reach. Laser pair.
++td_nod_minigunner_minigun_field:
++	Inherits: td_nod_minigunner_minigun
++	Warhead@Bullet_Light:
++		Versus:
++			Scout: 32
++		PercentageVersus:
++			Scout: 3
++
+ td_nod_minigunner_minigun:
+ 	Inherits@wh: ^Warhead_Bullet_Light
+ 	Inherits@proj: ^Projectile_Bullet_Light

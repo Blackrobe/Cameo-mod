@@ -1,0 +1,7 @@
+actor_id,opponent,role,case,subject_stance,opponent_stance,baseline,rounds,control_sha256,control_seed,control_wins,control_timeouts,control_own_hp_floor,control_enemy_hp_floor,subject_spend,opponent_spend
+ts_gdi_wolverine,army_bazooka,intended,both_ai,AttackAnything,AttackAnything,04,,,,,,,,2750,2640
+ts_gdi_wolverine,scrin_seeker,intended,both_ai,AttackAnything,AttackAnything,04,,,,,,,,3300,3250
+ts_gdi_wolverine,td_nod_lighttank,counter,both_ai,AttackAnything,AttackAnything,04,,,,,,,,2750,2790
+ra1_soviets_rifleinfantry,ts_gdi_wolverine,counter,both_ai,AttackAnything,AttackAnything,04,,,,,,,,1650,1650
+ra1_soviets_rifleinfantry,td_gdi_battletank,counter,both_ai,AttackAnything,AttackAnything,04,,,,,,,,1320,1300
+ts_nod_lightinfantry,ts_gdi_wolverine,counter,both_ai,AttackAnything,AttackAnything,04,,,,,,,,1680,1650

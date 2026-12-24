@@ -1,0 +1,11 @@
+atreides_sandbike
+ra1_allies_ranger
+ra1_allies_rifleinfantry
+td_gdi_humvee
+td_gdi_minigunner
+td_nod_buggy
+td_nod_minigunner
+ts_gdi_titan
+ts_gdi_wolverine
+ts_nod_attackbuggy
+ts_nod_rocketinfantry

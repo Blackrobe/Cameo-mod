@@ -1,0 +1,55 @@
+--- a/mods/cameo/ContentPacks/D2k/Atreides/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/D2k/Atreides/yaml/infantry.yaml
+@@ -60,7 +60,7 @@
+ 		IconPalette: d2kunit
+ 		Prerequisites: ~atreides_barracks
+ 	Health:
+-		HP: 40000
++		HP: 20000
+ 	Mobile:
+ 		Speed: 42
+ 	Armament@PRIMARY:
+--- a/mods/cameo/ContentPacks/D2k/Harkonnen/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/D2k/Harkonnen/yaml/infantry.yaml
+@@ -60,7 +60,7 @@
+ 		IconPalette: d2kunit
+ 		Prerequisites: ~harkonnen_barracks
+ 	Health:
+-		HP: 40000
++		HP: 20000
+ 	Mobile:
+ 		Speed: 42
+ 	Armament@PRIMARY:
+--- a/mods/cameo/ContentPacks/D2k/Corrino/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/D2k/Corrino/yaml/infantry.yaml
+@@ -147,7 +147,7 @@
+ 		IconPalette: d2kunit
+ 		Prerequisites: ~corrino_barracks
+ 	Health:
+-		HP: 40000
++		HP: 20000
+ 	Mobile:
+ 		Speed: 42
+ 	Armament@PRIMARY:
+--- a/mods/cameo/ContentPacks/D2k/Ixian/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/D2k/Ixian/yaml/infantry.yaml
+@@ -93,7 +93,7 @@
+ 	UpdatesPlayerStatistics:
+ 		AddToArmyValue: true
+ 	Health:
+-		HP: 12000
++		HP: 18000
+ 	ChangesHealth@SelfHealing:
+ 		Step: 12
+ 	Mobile:
+--- a/mods/cameo/ContentPacks/D2k/Ordos/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/D2k/Ordos/yaml/infantry.yaml
+@@ -137,7 +137,7 @@
+ 	UpdatesPlayerStatistics:
+ 		AddToArmyValue: true
+ 	Health:
+-		HP: 12000
++		HP: 18000
+ 	ChangesHealth@SelfHealing:
+ 		Step: 12
+ 	Mobile:

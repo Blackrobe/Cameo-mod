@@ -1,0 +1,8 @@
+army_bazooka
+scrin_gun_walker
+td_gdi_minigunner
+td_nod_minigunner
+tkm_rocketeer
+tkm_technical
+ts_gdi_lightinfantry
+ts_nod_attackbuggy

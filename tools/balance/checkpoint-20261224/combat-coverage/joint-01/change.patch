@@ -1,0 +1,2675 @@
+--- a/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/infantry.yaml
+@@ -31,7 +31,7 @@
+ 		Queue: Infantry, RAInfantry
+ 		Description: actor_e1.description
+ 	Armament@PRIMARY:
+-		Weapon: td_gdi_minigunner_minigun
++		Weapon: td_gdi_minigunner_minigun_t02
+ 		RequiresCondition: !td_gdi_upgrade_armorpiercingbullets
+ 	Armament@GARRISONED:
+ 		Name: garrisoned
+@@ -52,6 +52,8 @@
+ 
+ E1: #map import compatibility
+ 	Inherits: td_gdi_minigunner
++	Armament@PRIMARY:
++		Weapon: td_gdi_minigunner_minigun
+ 	Buildable:
+ 		Description: Basic infantry unit.\n  Strong vs Infantry\n  Weak vs Vehicles
+ 		-Queue:
+--- a/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/GDI/yaml/weapons.yaml
+@@ -5082,6 +5082,187 @@
+ 		Damage: 400000
+ 	-Warhead@Tesla_Super_ExtraDamage:
+ 	-Warhead@Tesla_Heavy_ExtraDamage:
++td_gdi_minigunner_minigun_t02:
++	Inherits: td_gdi_minigunner_minigun
++	Warhead@Bullet_Light:
++		ValidRelationships: Enemy
++		InvalidTargets: Air, Infantry
++		Versus:
++			Scout: 24
++			Light: 20
++			Medium: 12
++			Heavy: 8
++			Wood: 44
++			Concrete: 22
++	Warhead@OriginalInfantry: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Infantry
++		Spread: 67
++		Damage: 3539
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		PercentageDenominator: 10000
++		InvalidTargets: Air
++	Warhead@OriginalAllies: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground, Water, Air
++		Spread: 67
++		Damage: 3539
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		PercentageDenominator: 10000
++		InvalidTargets: Air
++
+ td_gdi_minigunner_minigun:
+ 	Inherits@wh: ^Warhead_Bullet_Light
+ 	Inherits@proj: ^Projectile_Bullet_Light
+--- a/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/infantry.yaml
+@@ -33,7 +33,7 @@
+ 		Queue: Infantry, RAInfantry
+ 		Description: actor_e1.description
+ 	Armament@PRIMARY:
+-		Weapon: td_nod_minigunner_minigun
++		Weapon: td_nod_minigunner_minigun_t02
+ 		RequiresCondition: !td_nod_upgrade_blackmarketupgrades
+ 	Armament@GARRISONED:
+ 		Name: garrisoned
+--- a/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/TiberianDawn/Nod/yaml/weapons.yaml
+@@ -4156,6 +4156,187 @@
+ 
+ # CLASSIC-RIFLE FAMILY (Formula v2 scout conversion 2026-07-19): Nod
+ # minigunner â€” burst 4, snappier rattle, shorter reach. Laser pair.
++td_nod_minigunner_minigun_t02:
++	Inherits: td_nod_minigunner_minigun
++	Warhead@Bullet_Light:
++		ValidRelationships: Enemy
++		InvalidTargets: Air, Infantry
++		Versus:
++			Scout: 24
++			Light: 20
++			Medium: 12
++			Heavy: 8
++			Wood: 44
++			Concrete: 22
++	Warhead@OriginalInfantry: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Infantry
++		Spread: 67
++		Damage: 3403
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		PercentageDenominator: 10000
++		InvalidTargets: Air
++	Warhead@OriginalAllies: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground, Water, Air
++		Spread: 67
++		Damage: 3403
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		PercentageDenominator: 10000
++		InvalidTargets: Air
++
+ td_nod_minigunner_minigun:
+ 	Inherits@wh: ^Warhead_Bullet_Light
+ 	Inherits@proj: ^Projectile_Bullet_Light
+--- a/mods/cameo/ContentPacks/RedAlert2Mod/TKM/yaml/vehicles.yaml
++++ b/mods/cameo/ContentPacks/RedAlert2Mod/TKM/yaml/vehicles.yaml
+@@ -192,7 +192,7 @@
+ 		TurnSpeed: 35
+ 		Offset: -160,0,200
+ 	Armament:
+-		Weapon: tkmtechmg
++		Weapon: tkmtechmg_esc_a01
+ 		LocalOffset: 171,0,285
+ 		MuzzleSequence: muzzle
+ 		RequiresCondition: !tkm_upgrade_titanarmorpiercingbulletsupgrade
+--- a/mods/cameo/ContentPacks/RedAlert2Mod/TKM/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/RedAlert2Mod/TKM/yaml/weapons.yaml
+@@ -4277,4 +4277,379 @@
+ 	Warhead@Flak_Medium:
+ 		ValidTargets: Air
+ 		Damage: 32000
+-		PercentageScale: 9997
+\ No newline at end of file
++		PercentageScale: 9997
++
++# Local trial copy. Keep all warhead positions and original class masks.
++tkmtechmg_esc_a01:
++	ValidTargets: Ground, Water, Air
++	ReloadDelay: 6
++	Range: 4153
++	TargetActorCenter: true
++	Warhead@Bullet_Medium: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Air, Water, Structure, Infantry
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++	Warhead@OtherGroundOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++		InvalidTargets: Air, Water, Structure, Infantry, Vehicle
++	Warhead@FriendlyOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Vehicle
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++		InvalidTargets: Air, Water, Structure, Infantry
++	Warhead@EnemyVehicle: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Vehicle
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 30
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 22
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++		InvalidTargets: Air, Water, Structure, Infantry
++	Projectile: InstantHitWithFakeBullets
++		Image: 50CAL
++		Inaccuracy: 100
++		FakeBulletNumber: 3
++		FakeBulletSpawnInterval: 2
++		FakeBulletSpeed: 4000
++		FakeBulletInaccuracy: 64
++		ContrailZOffset: 4000
++		ContrailStartColor: EECCAA
++		ContrailStartColorAlpha: 136
++		ContrailEndColor: 886644
++		ContrailEndColorAlpha: 34
++		ContrailStartWidth: 40
++		ContrailEndWidth: 80
++		ContrailLength: 8
++	Warhead@Effect: CreateEffect
++		Explosions: ra2_piffs
++		ValidTargets: Ground, Ship, Air
++		ExplosionPalette: ra2effect
++	Warhead@EffectWater: CreateEffect
++		Explosions: water_piffs
++		ValidTargets: Water, Underwater
++		InvalidTargets: Ship, Structure, Bridge
++	Warhead@ShieldHit: GrantExternalCondition
++		Condition: shieldhit
++		Duration: 4
++		Range: 1250
++		ValidTargets: Shielded
++	Warhead@Concrete: DamagesConcrete
++		Damage: 25
++	Warhead@ShieldHitEffect: CreateEffect
++		ImpactSounds: shielded_bullet_hit1.wav, shielded_bullet_hit2.wav, shielded_bullet_hit3.wav, shielded_bullet_hit4.wav
++		ValidTargets: Shielded
++	Warhead@EffectAir: CreateEffect
++		Explosions: ra2_piffs
++		ExplosionPalette: ra2effect
++	Report: mgun2.aud
+--- a/mods/cameo/ContentPacks/TiberianSun/Nod/yaml/vehicles.yaml
++++ b/mods/cameo/ContentPacks/TiberianSun/Nod/yaml/vehicles.yaml
+@@ -172,7 +172,7 @@
+ 	ChangesHealth@SelfHealing:
+ 		Step: 12
+ 	Armament@PRIMARY:
+-		Weapon: TSRaiderCannon
++		Weapon: TSRaiderCannon_esc_a01
+ 		LocalOffset: 0,-30,250, 0,30,250
+ 		Recoil: 64
+ 		RecoilRecovery: 26
+--- a/mods/cameo/ContentPacks/TiberianSun/Nod/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/TiberianSun/Nod/yaml/weapons.yaml
+@@ -1113,3 +1113,374 @@
+ 	Warhead@Chemical_Light:
+ 		Damage: 16000
+ 	-Warhead@Effect:
++
++# Local trial copy. Keep all warhead positions and original class masks.
++TSRaiderCannon_esc_a01:
++	ValidTargets: Ground, Water, Air
++	ReloadDelay: 20
++	Range: 4787
++	TargetActorCenter: true
++	Warhead@Bullet_Light: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Air, Water, Structure, Infantry
++		Spread: 67
++		Damage: 6000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++	Warhead@OtherGroundOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground
++		Spread: 67
++		Damage: 6000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		InvalidTargets: Air, Water, Structure, Infantry, Vehicle
++	Warhead@FriendlyOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Vehicle
++		Spread: 67
++		Damage: 6000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 79
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 68
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		InvalidTargets: Air, Water, Structure, Infantry
++	Warhead@EnemyVehicle: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Vehicle
++		Spread: 67
++		Damage: 6000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 139
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Scout: 156
++			CyborgLight: 154
++			Plate: 134
++			Fighter: 133
++			Wood: 132
++			ShipLight: 125
++			FlyingInfantry: 124
++			Light: 118
++			CyborgMedium: 113
++			Heroic: 105
++			AntiAirVehicle: 97
++			CyborgHeavy: 95
++			AntiAirShip: 95
++			Bomber: 89
++			Steel: 81
++			Medium: 26
++			CyborgHeroic: 77
++			Helicopter: 75
++			ShipHeavy: 74
++			AntiAirBuilding: 73
++			ShipMedium: 72
++			SubmarineLight: 70
++			Heavy: 20
++			ShipSuperheavy: 67
++			Concrete: 66
++			SubmarineHeavy: 64
++			Spaceship: 61
++			Superheavy: 56
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 17
++			None: 16
++			Flak: 15
++			AntiAirInfantry: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			CyborgLight: 12
++			Fighter: 11
++			Wood: 10
++			FlyingInfantry: 10
++			Light: 9
++			CyborgMedium: 9
++			ShipLight: 9
++			Bomber: 8
++			Steel: 7
++			AntiAirVehicle: 7
++			AntiAirShip: 7
++			Medium: 6
++			CyborgHeavy: 6
++			Helicopter: 5
++			AntiAirBuilding: 5
++			ShipMedium: 5
++			ShipHeavy: 5
++			Concrete: 4
++			CyborgHeroic: 4
++			SubmarineLight: 4
++			Heavy: 3
++			ShipSuperheavy: 3
++			Spaceship: 2
++			SubmarineHeavy: 2
++			Superheavy: 1
++		InvalidTargets: Air, Water, Structure, Infantry
++	Projectile: InstantHitWithFakeBullets
++		Image: 50CAL
++		Inaccuracy: 67
++		FakeBulletNumber: 2
++		FakeBulletSpawnInterval: 2
++		FakeBulletSpeed: 2000
++		FakeBulletInaccuracy: 48
++		ContrailZOffset: 4000
++		ContrailStartColor: 888888
++		ContrailStartColorAlpha: 136
++		ContrailEndColor: 444444
++		ContrailEndColorAlpha: 0
++		ContrailStartWidth: 30
++		ContrailEndWidth: 60
++		ContrailLength: 6
++	Warhead@Effect: CreateEffect
++		Explosions: piff
++		ValidTargets: Ground, Ship, Air
++	Warhead@EffectWater: CreateEffect
++		Explosions: water_piff
++		ValidTargets: Water, Underwater
++		InvalidTargets: Ship, Structure, Bridge
++	Warhead@ShieldHit: GrantExternalCondition
++		Condition: shieldhit
++		Duration: 3
++		Range: 1250
++		ValidTargets: Shielded
++	Warhead@ShieldHitEffect: CreateEffect
++		ImpactSounds: shielded_bullet_hit1.wav, shielded_bullet_hit2.wav, shielded_bullet_hit3.wav, shielded_bullet_hit4.wav
++		ValidTargets: Shielded
++	Burst: 4
++	BurstDelays: 2
++	Report: chaingn1.aud
+--- a/mods/cameo/ContentPacks/RedAlert/Allies/yaml/vehicles.yaml
++++ b/mods/cameo/ContentPacks/RedAlert/Allies/yaml/vehicles.yaml
+@@ -551,7 +551,7 @@
+ 		TurnSpeed: 32
+ 		Offset: -366,0,166
+ 	Armament:
+-		Weapon: ra1_allies_reconranger_recoillessgun
++		Weapon: ra1_allies_reconranger_recoillessgun_esc_a01
+ 		MuzzleSequence: muzzle
+ 		LocalOffset: 730,0,166
+ 		RequiresCondition: !ra1_allies_upgrade_cryomissiles
+--- a/mods/cameo/ContentPacks/RedAlert/Allies/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/RedAlert/Allies/yaml/weapons.yaml
+@@ -3606,3 +3606,693 @@
+ 	MinRange: 2365
+ 	Warhead@Concussion_Heavy:
+ 		Damage: 58173
++
++# Local trial copy. Keep all warhead positions and original class masks.
++ra1_allies_reconranger_recoillessgun_esc_a01:
++	ReloadDelay: 64
++	Range: 4925
++	Report: missile6.aud
++	Projectile: Missile
++		Duration: 16
++		Inaccuracy: 25
++		BeamColor: 0080FFC8
++		HelixPlayerColor: true
++		Blockable: false
++		ZOffset: 2048
++		HitAnim:
++		Speed: 666
++		InaccuracyType: PerCellIncrement
++		Image: d2k_RPG
++		Palette: d2keffect
++		TrailImage: bazooka_trail2
++		TrailPalette: effect75alpha
++		TrailInterval: 1
++		LaunchAngle: 125
++		Acceleration: 6
++		MaximumLaunchSpeed: 222
++		MinimumLaunchSpeed: 222
++		HorizontalRateOfTurn: 22
++		VerticalRateOfTurn: 22
++		ContrailZOffset: 4000
++		ContrailStartColor: FF884400
++		ContrailEndColor: 000000FF
++		ContrailStartWidth: 50
++		ContrailEndWidth: 100
++		ContrailLength: 0
++		Shadow: true
++		Arm: 0
++		AllowSnapping: true
++		HomingActivationDelay: 2
++		PointDefenseTypes: Missile
++	Warhead@RailgunWeaponPercentage: AreaDamagePercentage
++		AffectsParent: false
++		Spread: 125
++		Damage: 2
++		Versus:
++			REFLECTOR: 50
++			Shield: 35
++			Superheavy: 25
++			Heavy: 24
++			Medium: 23
++			Light: 22
++			Scout: 21
++			Heroic: 20
++			Plate: 19
++			Flak: 18
++			None: 17
++			Steel: 16
++			Concrete: 15
++			Wood: 14
++			Spaceship: 13
++			Helicopter: 12
++			Bomber: 11
++			Fighter: 10
++			CyborgLight: 19
++			CyborgMedium: 20
++			CyborgHeavy: 21
++			CyborgHeroic: 22
++			AntiAirInfantry: 17
++			AntiAirVehicle: 22
++			AntiAirBuilding: 15
++			ShipLight: 18
++			ShipMedium: 19
++			ShipHeavy: 20
++			ShipSuperheavy: 20
++			AntiAirShip: 18
++			FlyingInfantry: 17
++			SubmarineLight: 21
++			SubmarineHeavy: 22
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath, Incendiary
++		UpdatesUnitStatistics: false
++		ValidTargets: Ground, Water, Air
++	Warhead@Effect: CreateEffect
++		Explosions: small_poof
++		ImpactSounds: xplos.aud
++		ValidTargets: Ground, Air
++		ExplosionPalette: effect75alpha
++		ImpactActors: false
++	Warhead@ShieldHit: GrantExternalCondition
++		Condition: shieldhit
++		Duration: 12
++		Range: 1250
++		ValidTargets: Shielded
++	Warhead@Concrete: DamagesConcrete
++		Damage: 240
++	Warhead@ShieldHitEffect: CreateEffect
++		ImpactSounds: shielded_shell_hit1.wav, shielded_shell_hit2.wav, shielded_shell_hit3.wav, shielded_shell_hit4.wav
++		ValidTargets: Shielded
++	ValidTargets: Ground, Water, Air
++	TargetActorCenter: true
++	Warhead@MissileAP_Heavy: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Air, Water, Structure, Infantry
++		Spread: 85
++		Damage: 33000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 94
++			COMPOSITE: 44
++			BLAST: 69
++			REFLECTOR: 71
++			ARMOR: 70
++			Shield: 158
++			Superheavy: 196
++			Spaceship: 175
++			Heavy: 168
++			SubmarineHeavy: 152
++			SubmarineLight: 147
++			Medium: 144
++			AntiAirVehicle: 133
++			Helicopter: 128
++			ShipMedium: 128
++			ShipSuperheavy: 128
++			CyborgHeavy: 126
++			Light: 123
++			ShipHeavy: 118
++			Concrete: 113
++			Scout: 106
++			AntiAirShip: 106
++			Bomber: 104
++			CyborgMedium: 101
++			FlyingInfantry: 99
++			CyborgHeroic: 99
++			AntiAirBuilding: 97
++			Plate: 95
++			ShipLight: 87
++			Steel: 83
++			CyborgLight: 76
++			Fighter: 74
++			Flak: 71
++			Wood: 62
++			AntiAirInfantry: 58
++			Heroic: 50
++			None: 47
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 1210
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 35
++			Superheavy: 25
++			Heavy: 24
++			Medium: 23
++			Light: 22
++			AntiAirVehicle: 22
++			SubmarineHeavy: 22
++			Scout: 21
++			SubmarineLight: 21
++			Spaceship: 20
++			Helicopter: 19
++			ShipMedium: 19
++			ShipHeavy: 19
++			ShipSuperheavy: 19
++			Bomber: 18
++			CyborgHeroic: 18
++			ShipLight: 18
++			AntiAirShip: 18
++			Fighter: 17
++			CyborgHeavy: 17
++			Concrete: 16
++			FlyingInfantry: 16
++			CyborgMedium: 16
++			Steel: 15
++			CyborgLight: 15
++			AntiAirBuilding: 15
++			Wood: 14
++			Heroic: 13
++			Plate: 12
++			Flak: 11
++			None: 10
++			AntiAirInfantry: 10
++	Warhead@OtherGroundOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground
++		Spread: 85
++		Damage: 33000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 94
++			COMPOSITE: 44
++			BLAST: 69
++			REFLECTOR: 71
++			ARMOR: 70
++			Shield: 158
++			Superheavy: 196
++			Spaceship: 175
++			Heavy: 168
++			SubmarineHeavy: 152
++			SubmarineLight: 147
++			Medium: 144
++			AntiAirVehicle: 133
++			Helicopter: 128
++			ShipMedium: 128
++			ShipSuperheavy: 128
++			CyborgHeavy: 126
++			Light: 123
++			ShipHeavy: 118
++			Concrete: 113
++			Scout: 106
++			AntiAirShip: 106
++			Bomber: 104
++			CyborgMedium: 101
++			FlyingInfantry: 99
++			CyborgHeroic: 99
++			AntiAirBuilding: 97
++			Plate: 95
++			ShipLight: 87
++			Steel: 83
++			CyborgLight: 76
++			Fighter: 74
++			Flak: 71
++			Wood: 62
++			AntiAirInfantry: 58
++			Heroic: 50
++			None: 47
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 1210
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 35
++			Superheavy: 25
++			Heavy: 24
++			Medium: 23
++			Light: 22
++			AntiAirVehicle: 22
++			SubmarineHeavy: 22
++			Scout: 21
++			SubmarineLight: 21
++			Spaceship: 20
++			Helicopter: 19
++			ShipMedium: 19
++			ShipHeavy: 19
++			ShipSuperheavy: 19
++			Bomber: 18
++			CyborgHeroic: 18
++			ShipLight: 18
++			AntiAirShip: 18
++			Fighter: 17
++			CyborgHeavy: 17
++			Concrete: 16
++			FlyingInfantry: 16
++			CyborgMedium: 16
++			Steel: 15
++			CyborgLight: 15
++			AntiAirBuilding: 15
++			Wood: 14
++			Heroic: 13
++			Plate: 12
++			Flak: 11
++			None: 10
++			AntiAirInfantry: 10
++		InvalidTargets: Air, Water, Structure, Infantry, Vehicle
++	Warhead@FriendlyOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Vehicle
++		Spread: 85
++		Damage: 33000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 94
++			COMPOSITE: 44
++			BLAST: 69
++			REFLECTOR: 71
++			ARMOR: 70
++			Shield: 158
++			Superheavy: 196
++			Spaceship: 175
++			Heavy: 168
++			SubmarineHeavy: 152
++			SubmarineLight: 147
++			Medium: 144
++			AntiAirVehicle: 133
++			Helicopter: 128
++			ShipMedium: 128
++			ShipSuperheavy: 128
++			CyborgHeavy: 126
++			Light: 123
++			ShipHeavy: 118
++			Concrete: 113
++			Scout: 106
++			AntiAirShip: 106
++			Bomber: 104
++			CyborgMedium: 101
++			FlyingInfantry: 99
++			CyborgHeroic: 99
++			AntiAirBuilding: 97
++			Plate: 95
++			ShipLight: 87
++			Steel: 83
++			CyborgLight: 76
++			Fighter: 74
++			Flak: 71
++			Wood: 62
++			AntiAirInfantry: 58
++			Heroic: 50
++			None: 47
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 1210
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 35
++			Superheavy: 25
++			Heavy: 24
++			Medium: 23
++			Light: 22
++			AntiAirVehicle: 22
++			SubmarineHeavy: 22
++			Scout: 21
++			SubmarineLight: 21
++			Spaceship: 20
++			Helicopter: 19
++			ShipMedium: 19
++			ShipHeavy: 19
++			ShipSuperheavy: 19
++			Bomber: 18
++			CyborgHeroic: 18
++			ShipLight: 18
++			AntiAirShip: 18
++			Fighter: 17
++			CyborgHeavy: 17
++			Concrete: 16
++			FlyingInfantry: 16
++			CyborgMedium: 16
++			Steel: 15
++			CyborgLight: 15
++			AntiAirBuilding: 15
++			Wood: 14
++			Heroic: 13
++			Plate: 12
++			Flak: 11
++			None: 10
++			AntiAirInfantry: 10
++		InvalidTargets: Air, Water, Structure, Infantry
++	Warhead@EnemyVehicle: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Vehicle
++		Spread: 85
++		Damage: 33000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 94
++			COMPOSITE: 44
++			BLAST: 69
++			REFLECTOR: 71
++			ARMOR: 70
++			Shield: 158
++			Superheavy: 196
++			Spaceship: 175
++			Heavy: 44
++			SubmarineHeavy: 152
++			SubmarineLight: 147
++			Medium: 54
++			AntiAirVehicle: 133
++			Helicopter: 128
++			ShipMedium: 128
++			ShipSuperheavy: 128
++			CyborgHeavy: 126
++			Light: 123
++			ShipHeavy: 118
++			Concrete: 113
++			Scout: 106
++			AntiAirShip: 106
++			Bomber: 104
++			CyborgMedium: 101
++			FlyingInfantry: 99
++			CyborgHeroic: 99
++			AntiAirBuilding: 97
++			Plate: 95
++			ShipLight: 87
++			Steel: 83
++			CyborgLight: 76
++			Fighter: 74
++			Flak: 71
++			Wood: 62
++			AntiAirInfantry: 58
++			Heroic: 50
++			None: 47
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 1210
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 35
++			Superheavy: 25
++			Heavy: 24
++			Medium: 23
++			Light: 22
++			AntiAirVehicle: 22
++			SubmarineHeavy: 22
++			Scout: 21
++			SubmarineLight: 21
++			Spaceship: 20
++			Helicopter: 19
++			ShipMedium: 19
++			ShipHeavy: 19
++			ShipSuperheavy: 19
++			Bomber: 18
++			CyborgHeroic: 18
++			ShipLight: 18
++			AntiAirShip: 18
++			Fighter: 17
++			CyborgHeavy: 17
++			Concrete: 16
++			FlyingInfantry: 16
++			CyborgMedium: 16
++			Steel: 15
++			CyborgLight: 15
++			AntiAirBuilding: 15
++			Wood: 14
++			Heroic: 13
++			Plate: 12
++			Flak: 11
++			None: 10
++			AntiAirInfantry: 10
++		InvalidTargets: Air, Water, Structure, Infantry
++	Warhead@Glow: GlowImpact
++		Color: FFB84D
++		Scale: 0.8
++		FadeFrames: 15
++	Warhead@Smudge: LeaveSmudge
++		SmudgeType: SandCrater, RockCrater
++		InvalidTargets: Vehicle, Structure, wall, Husk, Creep
++	Warhead@EffectAir: CreateEffect
++		Explosions: big_explosion_air
++		ImpactSounds: EXPLLG2.WAV
++		ImpactActors: false
++		ValidTargets: Air
++	Warhead@GrenadePercentage: AreaDamagePercentage
++		ValidTargets: Ground, Water, Air
++		Spread: 200
++		Damage: 2
++		Falloff: 100, 50, 33, 25, 20
++		Versus:
++			Shield: 17
++			Scout: 16
++			Wood: 15
++			Light: 14
++			Concrete: 13
++			Medium: 12
++			Steel: 11
++			Heavy: 10
++			None: 9
++			Superheavy: 8
++			Flak: 7
++			Plate: 6
++			Heroic: 5
++			Fighter: 4
++			Bomber: 3
++			Helicopter: 2
++			Spaceship: 1
++			FlyingInfantry: 6
++			CyborgLight: 11
++			CyborgMedium: 9
++			CyborgHeavy: 8
++			CyborgHeroic: 6
++			AntiAirInfantry: 8
++			AntiAirVehicle: 13
++			AntiAirBuilding: 12
++			ShipLight: 14
++			ShipMedium: 12
++			ShipHeavy: 10
++			ShipSuperheavy: 9
++			AntiAirShip: 13
++			SubmarineLight: 11
++			SubmarineHeavy: 9
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		UpdatesUnitStatistics: false
++	Warhead@DuneRock: LeaveSmudge
++		SmudgeType: RockCrater
++		InvalidTargets: Vehicle, Structure, wall, Husk, Creep
++	Warhead@DuneSand: LeaveSmudge
++		SmudgeType: SandCrater
++		InvalidTargets: Vehicle, Structure, wall, Husk, Creep
++	Warhead@EffectWater: CreateEffect
++		Explosions: med_splash
++		ImpactSounds: splash9.aud
++		ValidTargets: Water, Underwater
++		InvalidTargets: Ship, Structure, Bridge
++	Warhead@ShrapnelWeaponPercentage: AreaDamagePercentage
++		ValidTargets: Ground, Water, Air
++		Spread: 300
++		Damage: 2
++		Falloff: 100, 75, 50, 25
++		Versus:
++			Shield: 25
++			Scout: 20
++			None: 19
++			Wood: 18
++			Light: 17
++			Flak: 16
++			Concrete: 15
++			Medium: 14
++			Plate: 13
++			Steel: 12
++			Heavy: 11
++			Heroic: 10
++			Superheavy: 9
++			Fighter: 8
++			Bomber: 7
++			Helicopter: 6
++			Spaceship: 5
++			FlyingInfantry: 12
++			CyborgLight: 18
++			CyborgMedium: 15
++			CyborgHeavy: 12
++			CyborgHeroic: 9
++			AntiAirInfantry: 17
++			AntiAirVehicle: 15
++			AntiAirBuilding: 13
++			ShipLight: 17
++			ShipMedium: 14
++			ShipHeavy: 11
++			ShipSuperheavy: 10
++			AntiAirShip: 15
++			SubmarineLight: 12
++			SubmarineHeavy: 10
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		UpdatesUnitStatistics: false
++	Warhead@ChaingunPercentage: AreaDamagePercentage
++		ValidTargets: Ground, Water, Air
++		Spread: 100
++		Damage: 2
++		Versus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			Fighter: 15
++			Wood: 14
++			Light: 13
++			Bomber: 12
++			Concrete: 11
++			Medium: 10
++			Helicopter: 9
++			Steel: 8
++			Heavy: 7
++			Spaceship: 6
++			Superheavy: 5
++			FlyingInfantry: 14
++			CyborgLight: 16
++			CyborgMedium: 14
++			CyborgHeavy: 11
++			CyborgHeroic: 9
++			AntiAirInfantry: 19
++			AntiAirVehicle: 11
++			AntiAirBuilding: 9
++			ShipLight: 13
++			ShipMedium: 10
++			ShipHeavy: 7
++			ShipSuperheavy: 6
++			AntiAirShip: 11
++			SubmarineLight: 8
++			SubmarineHeavy: 6
++		DamageTypes: Prone75Percent, TriggerProne, RippedApartDeath
++		UpdatesUnitStatistics: false
++	Warhead@FlakWeaponPercentage: AreaDamagePercentage
++		ValidTargets: Ground, Water, Air
++		Spread: 125
++		Damage: 2
++		Versus:
++			Shield: 25
++			Fighter: 20
++			Bomber: 19
++			Helicopter: 18
++			Spaceship: 17
++			None: 16
++			Flak: 15
++			Plate: 14
++			Heroic: 13
++			Scout: 12
++			Light: 11
++			Medium: 10
++			Heavy: 9
++			Superheavy: 8
++			Wood: 7
++			Concrete: 6
++			Steel: 5
++			FlyingInfantry: 15
++			CyborgLight: 13
++			CyborgMedium: 12
++			CyborgHeavy: 11
++			CyborgHeroic: 10
++			AntiAirInfantry: 15
++			AntiAirVehicle: 10
++			AntiAirBuilding: 5
++			ShipLight: 9
++			ShipMedium: 8
++			ShipHeavy: 7
++			ShipSuperheavy: 6
++			AntiAirShip: 8
++			SubmarineLight: 8
++			SubmarineHeavy: 7
++		DamageTypes: Prone75Percent, TriggerProne, DefaultDeath
++		UpdatesUnitStatistics: false
++	Warhead@TankDestroyerCannonPercentage: AreaDamagePercentage
++		ValidTargets: Ground, Water, Air
++		Spread: 75
++		Damage: 2
++		Versus:
++			Shield: 17
++			Superheavy: 16
++			Heavy: 15
++			Medium: 14
++			Light: 13
++			Scout: 12
++			Steel: 11
++			Concrete: 10
++			Wood: 9
++			Plate: 8
++			Flak: 7
++			None: 6
++			Heroic: 5
++			Spaceship: 4
++			Helicopter: 3
++			Bomber: 2
++			Fighter: 1
++			FlyingInfantry: 6
++			CyborgLight: 9
++			CyborgMedium: 10
++			CyborgHeavy: 11
++			CyborgHeroic: 9
++			AntiAirInfantry: 6
++			AntiAirVehicle: 13
++			AntiAirBuilding: 10
++			ShipLight: 11
++			ShipMedium: 12
++			ShipHeavy: 13
++			ShipSuperheavy: 13
++			AntiAirShip: 11
++			SubmarineLight: 13
++			SubmarineHeavy: 14
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		UpdatesUnitStatistics: false
++	Warhead@RA2Crater: LeaveSmudge
++		SmudgeType: RA2Crater
++		InvalidTargets: Vehicle, Structure, wall, Husk, Creep
++	Warhead@MediumMissilePercentage: AreaDamagePercentage
++		ValidTargets: Ground, Water, Air
++		Spread: 200
++		Damage: 2
++		Versus:
++			Shield: 25
++			Superheavy: 20
++			Spaceship: 19
++			Heavy: 18
++			Helicopter: 17
++			Steel: 16
++			Medium: 15
++			Bomber: 14
++			Concrete: 13
++			Light: 12
++			Fighter: 11
++			Wood: 10
++			Scout: 9
++			Plate: 8
++			Flak: 7
++			None: 6
++			Heroic: 5
++			FlyingInfantry: 10
++			CyborgLight: 8
++			CyborgMedium: 10
++			CyborgHeavy: 12
++			CyborgHeroic: 10
++			AntiAirInfantry: 6
++			AntiAirVehicle: 13
++			AntiAirBuilding: 14
++			ShipLight: 11
++			ShipMedium: 14
++			ShipHeavy: 17
++			ShipSuperheavy: 18
++			AntiAirShip: 12
++			SubmarineLight: 16
++			SubmarineHeavy: 18
++		DamageTypes: Prone75Percent, TriggerProne, SmallExplosionDeath
++		UpdatesUnitStatistics: false
+--- a/mods/cameo/ContentPacks/TiberianSun/GDI/yaml/vehicles.yaml
++++ b/mods/cameo/ContentPacks/TiberianSun/GDI/yaml/vehicles.yaml
+@@ -642,7 +642,7 @@
+ 		FacingTolerance: 0
+ 	Armament@PRIMARY:
+ 		Name: primary
+-		Weapon: TSAssaultCannon
++		Weapon: TSAssaultCannon_esc_f01
+ 		LocalOffset: 25,121,171, 0,-121,171
+ 		RequiresCondition: !ts_gdi_upgrade_sonicweaponry
+ 	Armament@Upgrade:
+@@ -708,7 +708,7 @@
+ 		FacingTolerance: 0
+ 	Armament@PRIMARY:
+ 		Name: primary
+-		Weapon: TSAssaultCannonTal
++		Weapon: TSAssaultCannonTal_esc_f01
+ 		LocalOffset: 25,121,171, 0,-121,171
+ 		RequiresCondition: !ts_gdi_upgrade_sonicweaponry
+ 	Armament@Upgrade:
+--- a/mods/cameo/ContentPacks/TiberianSun/GDI/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/TiberianSun/GDI/yaml/weapons.yaml
+@@ -2066,3 +2066,751 @@
+ 		Palette: ra2
+ 	InvalidTargets: Water
+ 	ValidTargets: Ground, Air
++
++# Local trial copy. Keep all warhead positions and original class masks.
++TSAssaultCannon_esc_f01:
++	Warhead@Bullet_Medium_Flat: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Air, Water, Structure, Vehicle
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 99
++			COMPOSITE: 42
++			BLAST: 68
++			REFLECTOR: 69
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			Flak: 160
++			Plate: 151
++			Scout: 117
++			Light: 108
++			Fighter: 99
++			Wood: 98
++			Bomber: 92
++			Heroic: 89
++			Steel: 85
++			Medium: 84
++			Helicopter: 75
++			Heavy: 67
++			Concrete: 62
++			Spaceship: 57
++			Superheavy: 55
++			CyborgLight: 147
++			CyborgMedium: 116
++			CyborgHeavy: 101
++			CyborgHeroic: 70
++			AntiAirInfantry: 179
++			AntiAirVehicle: 95
++			AntiAirBuilding: 73
++			ShipLight: 103
++			ShipMedium: 72
++			ShipHeavy: 75
++			ShipSuperheavy: 68
++			AntiAirShip: 86
++			FlyingInfantry: 112
++			SubmarineLight: 69
++			SubmarineHeavy: 64
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 9975
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			Fighter: 15
++			Wood: 14
++			Light: 13
++			Bomber: 12
++			Steel: 11
++			Medium: 10
++			Helicopter: 9
++			Concrete: 8
++			Heavy: 7
++			Spaceship: 6
++			Superheavy: 5
++			CyborgLight: 16
++			CyborgMedium: 14
++			CyborgHeavy: 11
++			CyborgHeroic: 9
++			AntiAirInfantry: 19
++			AntiAirVehicle: 11
++			AntiAirBuilding: 9
++			ShipLight: 13
++			ShipMedium: 9
++			ShipHeavy: 9
++			ShipSuperheavy: 7
++			AntiAirShip: 11
++			FlyingInfantry: 14
++			SubmarineLight: 8
++			SubmarineHeavy: 7
++	Warhead@OtherGroundOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 99
++			COMPOSITE: 42
++			BLAST: 68
++			REFLECTOR: 69
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			Flak: 160
++			Plate: 151
++			Scout: 117
++			Light: 108
++			Fighter: 99
++			Wood: 98
++			Bomber: 92
++			Heroic: 89
++			Steel: 85
++			Medium: 84
++			Helicopter: 75
++			Heavy: 67
++			Concrete: 62
++			Spaceship: 57
++			Superheavy: 55
++			CyborgLight: 147
++			CyborgMedium: 116
++			CyborgHeavy: 101
++			CyborgHeroic: 70
++			AntiAirInfantry: 179
++			AntiAirVehicle: 95
++			AntiAirBuilding: 73
++			ShipLight: 103
++			ShipMedium: 72
++			ShipHeavy: 75
++			ShipSuperheavy: 68
++			AntiAirShip: 86
++			FlyingInfantry: 112
++			SubmarineLight: 69
++			SubmarineHeavy: 64
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 9975
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			Fighter: 15
++			Wood: 14
++			Light: 13
++			Bomber: 12
++			Steel: 11
++			Medium: 10
++			Helicopter: 9
++			Concrete: 8
++			Heavy: 7
++			Spaceship: 6
++			Superheavy: 5
++			CyborgLight: 16
++			CyborgMedium: 14
++			CyborgHeavy: 11
++			CyborgHeroic: 9
++			AntiAirInfantry: 19
++			AntiAirVehicle: 11
++			AntiAirBuilding: 9
++			ShipLight: 13
++			ShipMedium: 9
++			ShipHeavy: 9
++			ShipSuperheavy: 7
++			AntiAirShip: 11
++			FlyingInfantry: 14
++			SubmarineLight: 8
++			SubmarineHeavy: 7
++		InvalidTargets: Air, Water, Structure, Vehicle, Infantry
++	Warhead@FriendlyOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Infantry
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 99
++			COMPOSITE: 42
++			BLAST: 68
++			REFLECTOR: 69
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			Flak: 160
++			Plate: 151
++			Scout: 117
++			Light: 108
++			Fighter: 99
++			Wood: 98
++			Bomber: 92
++			Heroic: 89
++			Steel: 85
++			Medium: 84
++			Helicopter: 75
++			Heavy: 67
++			Concrete: 62
++			Spaceship: 57
++			Superheavy: 55
++			CyborgLight: 147
++			CyborgMedium: 116
++			CyborgHeavy: 101
++			CyborgHeroic: 70
++			AntiAirInfantry: 179
++			AntiAirVehicle: 95
++			AntiAirBuilding: 73
++			ShipLight: 103
++			ShipMedium: 72
++			ShipHeavy: 75
++			ShipSuperheavy: 68
++			AntiAirShip: 86
++			FlyingInfantry: 112
++			SubmarineLight: 69
++			SubmarineHeavy: 64
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 9975
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			Fighter: 15
++			Wood: 14
++			Light: 13
++			Bomber: 12
++			Steel: 11
++			Medium: 10
++			Helicopter: 9
++			Concrete: 8
++			Heavy: 7
++			Spaceship: 6
++			Superheavy: 5
++			CyborgLight: 16
++			CyborgMedium: 14
++			CyborgHeavy: 11
++			CyborgHeroic: 9
++			AntiAirInfantry: 19
++			AntiAirVehicle: 11
++			AntiAirBuilding: 9
++			ShipLight: 13
++			ShipMedium: 9
++			ShipHeavy: 9
++			ShipSuperheavy: 7
++			AntiAirShip: 11
++			FlyingInfantry: 14
++			SubmarineLight: 8
++			SubmarineHeavy: 7
++		InvalidTargets: Air, Water, Structure, Vehicle
++	Warhead@EnemyInfantry: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Infantry
++		Spread: 100
++		Damage: 4000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 99
++			COMPOSITE: 42
++			BLAST: 68
++			REFLECTOR: 69
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			Flak: 550
++			Plate: 151
++			Scout: 117
++			Light: 108
++			Fighter: 99
++			Wood: 98
++			Bomber: 92
++			Heroic: 89
++			Steel: 85
++			Medium: 84
++			Helicopter: 75
++			Heavy: 67
++			Concrete: 62
++			Spaceship: 57
++			Superheavy: 55
++			CyborgLight: 147
++			CyborgMedium: 116
++			CyborgHeavy: 101
++			CyborgHeroic: 70
++			AntiAirInfantry: 179
++			AntiAirVehicle: 95
++			AntiAirBuilding: 73
++			ShipLight: 103
++			ShipMedium: 72
++			ShipHeavy: 75
++			ShipSuperheavy: 68
++			AntiAirShip: 86
++			FlyingInfantry: 112
++			SubmarineLight: 69
++			SubmarineHeavy: 64
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 9975
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			Fighter: 15
++			Wood: 14
++			Light: 13
++			Bomber: 12
++			Steel: 11
++			Medium: 10
++			Helicopter: 9
++			Concrete: 8
++			Heavy: 7
++			Spaceship: 6
++			Superheavy: 5
++			CyborgLight: 16
++			CyborgMedium: 14
++			CyborgHeavy: 11
++			CyborgHeroic: 9
++			AntiAirInfantry: 19
++			AntiAirVehicle: 11
++			AntiAirBuilding: 9
++			ShipLight: 13
++			ShipMedium: 9
++			ShipHeavy: 9
++			ShipSuperheavy: 7
++			AntiAirShip: 11
++			FlyingInfantry: 14
++			SubmarineLight: 8
++			SubmarineHeavy: 7
++		InvalidTargets: Air, Water, Structure, Vehicle
++	ValidTargets: Ground, Water, Air
++	ReloadDelay: 33
++	Range: 6305
++	TargetActorCenter: true
++	Projectile: Bullet
++		Image: 50CAL
++		Inaccuracy: 200
++		FakeBulletNumber: 3
++		FakeBulletSpawnInterval: 2
++		FakeBulletSpeed: 4000
++		FakeBulletInaccuracy: 64
++		ContrailZOffset: 4000
++		ContrailStartColor: EECCAA
++		ContrailStartColorAlpha: 136
++		ContrailEndColor: 886644
++		ContrailEndColorAlpha: 34
++		ContrailStartWidth: 40
++		ContrailEndWidth: 80
++		ContrailLength: 8
++		Speed: 2000
++	Warhead@Effect: CreateEffect
++		Explosions: piffs
++		ValidTargets: Ground, Ship, Air
++	Warhead@EffectWater: CreateEffect
++		Explosions: water_piffs
++		ValidTargets: Water, Underwater
++		InvalidTargets: Ship, Structure, Bridge
++	Warhead@ShieldHit: GrantExternalCondition
++		Condition: shieldhit
++		Duration: 4
++		Range: 1250
++		ValidTargets: Shielded
++	Warhead@Concrete: DamagesConcrete
++		Damage: 25
++	Warhead@ShieldHitEffect: CreateEffect
++		ImpactSounds: shielded_bullet_hit1.wav, shielded_bullet_hit2.wav, shielded_bullet_hit3.wav, shielded_bullet_hit4.wav
++		ValidTargets: Shielded
++	Burst: 2
++	BurstDelays: 2
++	Report: tsgun4.aud
++
++# Local trial copy. Keep all warhead positions and original class masks.
++TSAssaultCannonTal_esc_f01:
++	ValidTargets: Ground, Water, Air
++	ReloadDelay: 40
++	Range: 6520
++	TargetActorCenter: true
++	Warhead@Bullet_Medium: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Air, Water, Structure, Vehicle
++		Spread: 100
++		Damage: 8000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++	Warhead@OtherGroundOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Ground
++		Spread: 100
++		Damage: 8000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++		InvalidTargets: Air, Water, Structure, Vehicle, Infantry
++	Warhead@FriendlyOriginal: AreaDamage
++		ValidRelationships: Ally, Neutral
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Infantry
++		Spread: 100
++		Damage: 8000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 163
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++		InvalidTargets: Air, Water, Structure, Vehicle
++	Warhead@EnemyInfantry: AreaDamage
++		ValidRelationships: Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 50
++		ValidTargets: Infantry
++		Spread: 100
++		Damage: 8000
++		Falloff: 100, 0
++		Versus:
++			HAZMAT: 98
++			COMPOSITE: 42
++			BLAST: 69
++			REFLECTOR: 70
++			ARMOR: 70
++			Shield: 150
++			None: 200
++			AntiAirInfantry: 181
++			Flak: 430
++			Plate: 155
++			CyborgLight: 151
++			Scout: 123
++			CyborgMedium: 121
++			FlyingInfantry: 118
++			Light: 114
++			ShipLight: 109
++			CyborgHeavy: 107
++			Fighter: 106
++			Wood: 104
++			AntiAirVehicle: 101
++			Bomber: 98
++			Heroic: 95
++			AntiAirShip: 93
++			Steel: 92
++			Medium: 90
++			ShipHeavy: 83
++			Helicopter: 82
++			AntiAirBuilding: 80
++			ShipMedium: 79
++			CyborgHeroic: 77
++			ShipSuperheavy: 76
++			SubmarineLight: 76
++			Heavy: 74
++			SubmarineHeavy: 72
++			Concrete: 69
++			Spaceship: 64
++			Superheavy: 62
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		PercentageScale: 10000
++		PercentageSpread: 50
++		PercentageVersus:
++			Shield: 25
++			None: 20
++			Flak: 19
++			AntiAirInfantry: 19
++			Plate: 18
++			Heroic: 17
++			Scout: 16
++			CyborgLight: 16
++			Fighter: 15
++			Wood: 14
++			FlyingInfantry: 14
++			CyborgMedium: 14
++			Light: 13
++			ShipLight: 13
++			Bomber: 12
++			Steel: 11
++			CyborgHeavy: 11
++			AntiAirVehicle: 11
++			AntiAirShip: 11
++			Medium: 10
++			Helicopter: 9
++			CyborgHeroic: 9
++			AntiAirBuilding: 9
++			ShipMedium: 9
++			ShipHeavy: 9
++			Concrete: 8
++			SubmarineLight: 8
++			Heavy: 7
++			ShipSuperheavy: 7
++			SubmarineHeavy: 7
++			Spaceship: 6
++			Superheavy: 5
++		InvalidTargets: Air, Water, Structure, Vehicle
++	Projectile: Bullet
++		Image: 50CAL
++		Inaccuracy: 200
++		FakeBulletNumber: 3
++		FakeBulletSpawnInterval: 2
++		FakeBulletSpeed: 4000
++		FakeBulletInaccuracy: 64
++		ContrailZOffset: 4000
++		ContrailStartColor: EECCAA
++		ContrailStartColorAlpha: 136
++		ContrailEndColor: 886644
++		ContrailEndColorAlpha: 34
++		ContrailStartWidth: 40
++		ContrailEndWidth: 80
++		ContrailLength: 8
++		Speed: 2000
++	Warhead@Effect: CreateEffect
++		Explosions: piffs
++		ValidTargets: Ground, Ship, Air
++	Warhead@EffectWater: CreateEffect
++		Explosions: water_piffs
++		ValidTargets: Water, Underwater
++		InvalidTargets: Ship, Structure, Bridge
++	Warhead@ShieldHit: GrantExternalCondition
++		Condition: shieldhit
++		Duration: 4
++		Range: 1250
++		ValidTargets: Shielded
++	Warhead@Concrete: DamagesConcrete
++		Damage: 25
++	Warhead@ShieldHitEffect: CreateEffect
++		ImpactSounds: shielded_bullet_hit1.wav, shielded_bullet_hit2.wav, shielded_bullet_hit3.wav, shielded_bullet_hit4.wav
++		ValidTargets: Shielded
++	Burst: 2
++	BurstDelays: 2
++	Report: tsgun4.aud

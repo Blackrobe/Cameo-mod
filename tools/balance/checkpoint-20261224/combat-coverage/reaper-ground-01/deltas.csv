@@ -1,0 +1,2 @@
+actor_id,trait,weapon,trial,valid_class,targets,warhead,diff,alternate,guards
+cabal_heavyreaper,Armament,CabalHeavyReaperMissiles,CabalHeavyReaperMissiles_ground01,Vehicle,"Enemy Vehicle excluding Air, Water, Structure, Infantry",Warhead@MissileHE_Heavy_Flat,Scout 129 to 179|Medium 118 to 167,CabalHeavyReaperMissiles_AA|CabalHeavyReaperTrap,"No upgrade/rank definition, price, health, armor, priority, range, reload, projectile, percentage, secondary, splash or other weapon edits. Base active rank multipliers still scale its field weapon."

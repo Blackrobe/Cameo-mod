@@ -1,0 +1,1861 @@
+{
+ "cases": [
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 191250,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "armor-escort",
+   "round": 1,
+   "spend_a": 1550,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 191250,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "armor-escort",
+   "round": 2,
+   "spend_a": 1550,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 191250,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "armor-escort",
+   "round": 3,
+   "spend_a": 1550,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 191250,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "armor-escort",
+   "round": 4,
+   "spend_a": 1550,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 176250,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "armor-escort",
+   "round": 5,
+   "spend_a": 1450,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 176250,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "armor-escort",
+   "round": 6,
+   "spend_a": 1450,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "West",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 176250,
+   "hp_b": 130000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "armor-escort",
+   "round": 7,
+   "spend_a": 1450,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 950,
+     "facing": "East",
+     "hp": 100000,
+     "id": "ts_gdi_titan",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 176250,
+   "hp_b": 130000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "armor-escort",
+   "round": 8,
+   "spend_a": 1450,
+   "spend_b": 1500
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 52,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 191250,
+   "hp_b": 152000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "disc-screen",
+   "round": 9,
+   "spend_a": 1550,
+   "spend_b": 1560
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 44,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 191250,
+   "hp_b": 152000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "disc-screen",
+   "round": 10,
+   "spend_a": 1550,
+   "spend_b": 1560
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 56,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 191250,
+   "hp_b": 152000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "disc-screen",
+   "round": 11,
+   "spend_a": 1550,
+   "spend_b": 1560
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 40,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 191250,
+   "hp_b": 152000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "one-walker",
+   "profile": "disc-screen",
+   "round": 12,
+   "spend_a": 1550,
+   "spend_b": 1560
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 176250,
+   "hp_b": 136000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "disc-seven",
+   "round": 13,
+   "spend_a": 1450,
+   "spend_b": 1440
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 176250,
+   "hp_b": 136000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "disc-seven",
+   "round": 14,
+   "spend_a": 1450,
+   "spend_b": 1440
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "West",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 176250,
+   "hp_b": 136000,
+   "orientation": 1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "disc-seven",
+   "round": 15,
+   "spend_a": 1450,
+   "spend_b": 1440
+  },
+  {
+   "a": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 500,
+     "facing": "East",
+     "hp": 60000,
+     "id": "scrin_gun_walker",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_gdi_discthrower",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 176250,
+   "hp_b": 136000,
+   "orientation": -1,
+   "owner_a": "scrin",
+   "owner_b": "ts_gdi",
+   "package": "two-walkers",
+   "profile": "disc-seven",
+   "round": 16,
+   "spend_a": 1450,
+   "spend_b": 1440
+  }
+ ],
+ "version": 1
+}

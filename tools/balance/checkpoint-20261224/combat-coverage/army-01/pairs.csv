@@ -1,0 +1,29 @@
+actor_id,opponent,role,why,na,nb,credits,opposing
+army_machinegunner,td_nod_minigunner,intended,"Rifle role, Flak armor. Inspect first hurt, weakest surviving HP and both orientations.",3,13,1680,1690
+army_machinegunner,td_gdi_minigunner,intended,"Rifle role, Flak armor. Inspect first hurt, weakest surviving HP and both orientations.",3,16,1680,1760
+army_machinegunner,td_nod_rocketsoldier,intended,Exposed rockets with None armor. No anti-vehicle pressure from this control.,5,7,2800,2730
+army_machinegunner,td_gdi_rocketsoldier,intended,Exposed rockets with None armor. No anti-vehicle pressure from this control.,5,6,2800,2700
+army_machinegunner,td_nod_lighttank,counter,Medium then Heavy should stop unsupported gun crews.,5,3,2800,2790
+army_machinegunner,td_gdi_battletank,counter,Medium then Heavy should stop unsupported gun crews.,7,3,3920,3900
+army_machinegunner,td_nod_buggy,counter,Fast anti-personnel vehicles must retain counterplay.,11,10,6160,5900
+army_machinegunner,td_gdi_humvee,counter,Fast anti-personnel vehicles must retain counterplay.,5,5,2800,2800
+army_biplane,td_gdi_humvee,intended,Acquire Scouts using AttackMove without infantry present. Check real damage.,3,5,2700,2800
+army_biplane,td_nod_buggy,intended,Acquire Scouts using AttackMove without infantry present. Check real damage.,4,6,3600,3540
+army_biplane,td_nod_minigunner,intended,Confirm primary infantry attack. Separate from vehicle access.,2,14,1800,1820
+army_biplane,td_gdi_minigunner,intended,Confirm primary infantry attack. Separate from vehicle access.,2,16,1800,1760
+army_biplane,td_nod_lighttank,peer,Target acquisition diagnostic only. A clean health stalemate is a targeting failure.,3,3,2700,2790
+army_biplane,td_nod_rocketsoldier,counter,Check exposure to opposing AA.,3,7,2700,2730
+army_biplane,td_gdi_rocketsoldier,counter,Check exposure to opposing AA.,3,6,2700,2700
+army_plane,td_gdi_humvee,intended,Acquire Scouts using AttackMove without infantry present. Check real damage.,4,9,4800,5040
+army_plane,td_nod_buggy,intended,Acquire Scouts using AttackMove without infantry present. Check real damage.,3,6,3600,3540
+army_plane,td_nod_minigunner,intended,Confirm primary infantry attack. Separate from vehicle access.,1,9,1200,1170
+army_plane,td_gdi_minigunner,intended,Confirm primary infantry attack. Separate from vehicle access.,1,11,1200,1210
+army_plane,td_nod_lighttank,peer,Target acquisition diagnostic only. A clean health stalemate is a targeting failure.,3,4,3600,3720
+army_plane,td_nod_rocketsoldier,counter,Check exposure to opposing AA.,3,9,3600,3510
+army_plane,td_gdi_rocketsoldier,counter,Check exposure to opposing AA.,3,8,3600,3600
+army_bazooka,td_nod_lighttank,intended,Separate anti-vehicle and air claims.,11,5,4840,4650
+army_bazooka,td_gdi_battletank,intended,Separate anti-vehicle and air claims.,6,2,2640,2600
+army_bazooka,td_nod_apacheattackhelicopter,intended,Separate anti-vehicle and air claims.,7,2,3080,3200
+army_bazooka,td_gdi_orca,intended,Separate anti-vehicle and air claims.,8,2,3520,3400
+army_bazooka,td_nod_minigunner,counter,Keep rifles as counter.,4,14,1760,1820
+army_bazooka,td_gdi_minigunner,counter,Keep rifles as counter.,4,16,1760,1760

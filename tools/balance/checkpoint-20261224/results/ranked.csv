@@ -1,0 +1,12 @@
+first,seed,a,b,map,fresh,linked_questions,historical_overlap,examples,cli
+53,2026122453,ordos,ra2_soviets,Border Duel,4,0,1,,"ordos,ra2_soviets,Border Duel.oramap,2026122453,both"
+55,2026122455,ra2_allies,steelconsortium,Border Duel,4,0,0,,"ra2_allies,steelconsortium,Border Duel.oramap,2026122455,both"
+57,2026122457,td_nod,wc2_orcs,A Nuclear Winter,4,0,2,,"td_nod,wc2_orcs,_ra_a-nuclear-winter.oramap,2026122457,both"
+59,2026122459,eden,schwarzermond,Border Duel,4,0,0,,"eden,schwarzermond,Border Duel.oramap,2026122459,both"
+61,2026122461,futuretech,plymouth,Border Duel,4,0,0,,"futuretech,plymouth,Border Duel.oramap,2026122461,both"
+63,2026122463,japan,naxis,Border Duel,4,0,0,,"japan,naxis,Border Duel.oramap,2026122463,both"
+65,2026122465,terran,zerg,A Nuclear Winter,4,0,1,,"terran,zerg,_ra_a-nuclear-winter.oramap,2026122465,both"
+67,2026122467,corrino,ra1_soviets,Border Duel,3,3,12,corrino_sardaukar_berserker>ra1_soviets_dragunovantimaterialsniper|corrino_sardaukar_sword>ra1_soviets_dragunovantimaterialsniper|ra1_soviets_heavytank>corrino_sardaukar_javelin,"corrino,ra1_soviets,Border Duel.oramap,2026122467,both"
+69,2026122469,harkonnen,yuri,Border Duel,3,0,4,,"harkonnen,yuri,Border Duel.oramap,2026122469,both"
+71,2026122471,ra1_allies,ts_gdi,Border Duel,2,18,5,ra1_allies_machinegunner>ts_gdi_wolverine|ra1_allies_mediumtank>ts_gdi_wolverine|ra1_allies_reconranger>ts_gdi_titan|ra1_allies_rifleinfantry>ts_gdi_wolverine|ra1_allies_rocketsoldier>ts_gdi_lightinfantry|ra1_allies_rocketsoldier>ts_gdi_titan|ra1_allies_sheridanassaulttank>ts_gdi_lightinfantry|ra1_allies_tankdestroyer>ts_gdi_wolverine|ra1_allies_tigerheavytank>ts_gdi_wolverine|ts_gdi_falconenforcer>ra1_allies_rifleinfantry|ts_gdi_hovermlrs>ra1_allies_rifleinfantry|ts_gdi_lightinfantry>ra1_allies_ranger,"ra1_allies,ts_gdi,Border Duel.oramap,2026122471,both"
+73,2026122473,scrin,td_gdi,A Nuclear Winter,1,22,10,scrin_annihilator_tripod>td_gdi_battletank|scrin_buzzers>td_gdi_humvee|scrin_buzzers>td_gdi_minigunner|scrin_corrupter>td_gdi_battletank|scrin_corrupter>td_gdi_minigunner|scrin_devourer_tank>td_gdi_battletank|scrin_disintegrator>td_gdi_battletank|scrin_disintegrator>td_gdi_minigunner|scrin_gun_walker>td_gdi_battletank|scrin_gun_walker>td_gdi_minigunner|scrin_ravager>td_gdi_humvee|scrin_ravager>td_gdi_minigunner,"scrin,td_gdi,_ra_a-nuclear-winter.oramap,2026122473,both"

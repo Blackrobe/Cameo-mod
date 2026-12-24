@@ -1,0 +1,14 @@
+army_bazooka
+atreides_lightinfantry
+atreides_rockettrooper
+cabal_ascended
+cabal_rocketcyborg
+ra1_allies_mediumtank
+ra1_allies_rifleinfantry
+ra1_allies_rocketsoldier
+td_gdi_battletank
+td_gdi_rocketsoldier
+td_nod_lighttank
+td_nod_rocketsoldier
+ts_gdi_wolverine
+ts_nod_rocketinfantry

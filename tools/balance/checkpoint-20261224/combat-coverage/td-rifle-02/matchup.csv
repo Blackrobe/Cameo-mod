@@ -1,0 +1,13 @@
+actor_id,opponent,role,request_order,kind,opponent_armor,subject_gate,opponent_gate,subject_spend,opponent_spend,actual_controls
+ts_gdi_lightinfantry,ra1_allies_ranger,control,1,unchanged,Scout,~ts_gdi_barracks,~ra1_allies_warfactory,1560,1530,"Unchanged first pair across all arms, exact raw control."
+td_gdi_minigunner,td_nod_minigunner,peer,2,infantry,Flak,~td_gdi_barracks,~td_nod_handofnod,1760,1820,Both Flak field rifles remain ordinary. Timings do not have to agree after prior stochastic fights.
+td_gdi_minigunner,corrino_sardaukar_bazooka,intended,3,infantry,Heavy,~td_gdi_barracks,~corrino_barracks,1760,1800,"Enemy Heavy infantry remains on original branch, never the armor experiment."
+td_nod_minigunner,td_gdi_rocketsoldier,intended,4,infantry,None,~td_nod_handofnod,~td_gdi_barracks|~!td_gdi_promotion_missilesoldier,1820,1800,"Ordinary anti-rocket role. Compare infantry-only damage, openings and counters."
+td_nod_minigunner,td_gdi_humvee,counter,5,Scout,Scout,~td_nod_handofnod,~td_gdi_weaponsfactory|~!td_gdi_promotion_humveemkii,1690,1680,"TD GDI Humvee, original stock mounted weapon."
+td_gdi_minigunner,td_nod_buggy,counter,6,Scout,Scout,~td_gdi_barracks,~td_nod_airstrip|~!td_nod_promotion_buggymkii,1760,1770,"TD Nod Buggy, original stock mounted weapon."
+td_nod_minigunner,ts_nod_attackbuggy,counter,7,Scout,Scout,~td_nod_handofnod,~ts_nod_warfactory,1820,1800,Independent Tiberian Sun anti-personnel scout.
+td_gdi_minigunner,ts_gdi_wolverine,counter,8,Light,Light,~td_gdi_barracks,~ts_gdi_warfactory|~!ts_gdi_promotion_wolverinemkii,1650,1650,"TS Wolverine, Light class."
+td_nod_minigunner,ts_gdi_wolverine,counter,9,Light,Light,~td_nod_handofnod,~ts_gdi_warfactory|~!ts_gdi_promotion_wolverinemkii,1690,1650,Repeat against exact same Light class for Nod.
+td_gdi_minigunner,ra1_soviets_gatlingtank,counter,10,Medium,Medium,~td_gdi_barracks,~ra1_soviets_warfactory|~ra1_soviets_promotion_gatlingtank|~!ra1_soviets_doctrine_conscription,1100,1100,Unmodified promoted Medium Gatling Tank. No purchase claim.
+td_gdi_minigunner,ra1_allies_mediumtank,counter,11,Heavy,Heavy,~td_gdi_barracks,~ra1_allies_warfactory|~!ra1_allies_promotion_tigerheavytank,1320,1280,Allied Medium Tank actually has Heavy armor.
+td_nod_minigunner,td_gdi_battletank,counter,12,Heavy,Heavy,~td_nod_handofnod,~td_gdi_weaponsfactory|~!td_gdi_promotion_predatortank,1300,1300,GDI Battle Tank has Heavy armor.

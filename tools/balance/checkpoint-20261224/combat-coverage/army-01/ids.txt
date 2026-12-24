@@ -1,0 +1,4 @@
+army_bazooka
+army_biplane
+army_machinegunner
+army_plane

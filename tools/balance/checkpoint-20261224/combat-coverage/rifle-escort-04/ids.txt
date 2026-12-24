@@ -1,0 +1,6 @@
+asianalliance_militia
+ra1_allies_rifleinfantry
+ra1_soviets_rifleinfantry
+tkm_rifleman
+ts_gdi_lightinfantry
+ts_nod_lightinfantry

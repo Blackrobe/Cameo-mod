@@ -1,0 +1,9 @@
+actor_id,opponent,role,why,na,nb,credits,opposing
+army_machinegunner,td_nod_minigunner,intended,"Rifle role, Flak armor. Inspect first hurt, weakest surviving HP and both orientations.",3,13,1680,1690
+army_machinegunner,td_gdi_minigunner,intended,"Rifle role, Flak armor. Inspect first hurt, weakest surviving HP and both orientations.",3,16,1680,1760
+army_machinegunner,td_nod_rocketsoldier,intended,Exposed rockets with None armor. No anti-vehicle pressure from this control.,5,7,2800,2730
+army_machinegunner,td_gdi_rocketsoldier,intended,Exposed rockets with None armor. No anti-vehicle pressure from this control.,5,6,2800,2700
+army_machinegunner,td_nod_lighttank,counter,Medium then Heavy should stop unsupported gun crews.,5,3,2800,2790
+army_machinegunner,td_gdi_battletank,counter,Medium then Heavy should stop unsupported gun crews.,7,3,3920,3900
+army_machinegunner,td_nod_buggy,counter,Fast anti-personnel vehicles must retain counterplay.,11,10,6160,5900
+army_machinegunner,td_gdi_humvee,counter,Fast anti-personnel vehicles must retain counterplay.,5,5,2800,2800

@@ -1,0 +1,2565 @@
+{
+ "cases": [
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 140000,
+   "hp_b": 183000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "pair",
+   "profile": "rockets",
+   "round": 1,
+   "spend_a": 2200,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 140000,
+   "hp_b": 183000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "pair",
+   "profile": "rockets",
+   "round": 2,
+   "spend_a": 2200,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 140000,
+   "hp_b": 183000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "pair",
+   "profile": "rockets",
+   "round": 3,
+   "spend_a": 2200,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 140000,
+   "hp_b": 183000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "pair",
+   "profile": "rockets",
+   "round": 4,
+   "spend_a": 2200,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 183000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "advanced",
+   "profile": "rockets",
+   "round": 5,
+   "spend_a": 2300,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 183000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "advanced",
+   "profile": "rockets",
+   "round": 6,
+   "spend_a": 2300,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 183000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "advanced",
+   "profile": "rockets",
+   "round": 7,
+   "spend_a": 2300,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 16000,
+     "id": "td_gdi_rocketsoldier",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 183000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "advanced",
+   "profile": "rockets",
+   "round": 8,
+   "spend_a": 2300,
+   "spend_b": 2200
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 140000,
+   "hp_b": 257250,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "pair",
+   "profile": "light",
+   "round": 9,
+   "spend_a": 2200,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 140000,
+   "hp_b": 257250,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "pair",
+   "profile": "light",
+   "round": 10,
+   "spend_a": 2200,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 140000,
+   "hp_b": 257250,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "pair",
+   "profile": "light",
+   "round": 11,
+   "spend_a": 2200,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 140000,
+   "hp_b": 257250,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "pair",
+   "profile": "light",
+   "round": 12,
+   "spend_a": 2200,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 257250,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "advanced",
+   "profile": "light",
+   "round": 13,
+   "spend_a": 2300,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 257250,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "advanced",
+   "profile": "light",
+   "round": 14,
+   "spend_a": 2300,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 257250,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "advanced",
+   "profile": "light",
+   "round": 15,
+   "spend_a": 2300,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 900,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_ascended",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 257250,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "advanced",
+   "profile": "light",
+   "round": 16,
+   "spend_a": 2300,
+   "spend_b": 2300
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 302000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "screened",
+   "profile": "armor",
+   "round": 17,
+   "spend_a": 2500,
+   "spend_b": 2600
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 302000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "screened",
+   "profile": "armor",
+   "round": 18,
+   "spend_a": 2500,
+   "spend_b": 2600
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 1300,
+     "facing": "West",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 302000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "screened",
+   "profile": "armor",
+   "round": 19,
+   "spend_a": 2500,
+   "spend_b": 2600
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 1300,
+     "facing": "East",
+     "hp": 151000,
+     "id": "td_gdi_battletank",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 302000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "td_gdi",
+   "package": "screened",
+   "profile": "armor",
+   "round": 20,
+   "spend_a": 2500,
+   "spend_b": 2600
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 50,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 252000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "war",
+   "round": 21,
+   "spend_a": 2500,
+   "spend_b": 2500
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 46,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 252000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "war",
+   "round": 22,
+   "spend_a": 2500,
+   "spend_b": 2500
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 54,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 252000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "war",
+   "round": 23,
+   "spend_a": 2500,
+   "spend_b": 2500
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 42,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 252000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "war",
+   "round": 24,
+   "spend_a": 2500,
+   "spend_b": 2500
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 276000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "anti",
+   "round": 25,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 276000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "anti",
+   "round": 26,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 150,
+     "facing": "West",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 276000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "anti",
+   "round": 27,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 150,
+     "facing": "East",
+     "hp": 18750,
+     "id": "scrin_disintegrator",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 276000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "anti",
+   "round": 28,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 306000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "swarm",
+   "round": 29,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 150000,
+   "hp_b": 306000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "swarm",
+   "round": 30,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "West",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "West",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "West",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 306000,
+   "orientation": 1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "swarm",
+   "round": 31,
+   "spend_a": 2500,
+   "spend_b": 2450
+  },
+  {
+   "a": [
+    {
+     "cost": 1400,
+     "facing": "East",
+     "hp": 80000,
+     "id": "cabal_devout",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 1100,
+     "facing": "East",
+     "hp": 70000,
+     "id": "cabal_cyborgreaper",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 18000,
+     "id": "scrin_buzzers",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 1250,
+     "facing": "East",
+     "hp": 126000,
+     "id": "scrin_devourer_tank",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 150000,
+   "hp_b": 306000,
+   "orientation": -1,
+   "owner_a": "cabal",
+   "owner_b": "scrin",
+   "package": "screened",
+   "profile": "swarm",
+   "round": 32,
+   "spend_a": 2500,
+   "spend_b": 2450
+  }
+ ],
+ "version": 1
+}

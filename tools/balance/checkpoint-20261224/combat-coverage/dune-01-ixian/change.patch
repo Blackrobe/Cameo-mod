@@ -1,0 +1,11 @@
+--- a/mods/cameo/ContentPacks/D2k/Ixian/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/D2k/Ixian/yaml/infantry.yaml
+@@ -93,7 +93,7 @@
+ 	UpdatesPlayerStatistics:
+ 		AddToArmyValue: true
+ 	Health:
+-		HP: 12000
++		HP: 18000
+ 	ChangesHealth@SelfHealing:
+ 		Step: 12
+ 	Mobile:

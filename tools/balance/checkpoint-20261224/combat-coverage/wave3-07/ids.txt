@@ -1,0 +1,6 @@
+asianalliance_fanatic
+harkonnen_sardaukar
+ra1_allies_machinegunner
+td_gdi_shotgunner
+tkm_juggernaut
+ts_gdi_riottrooper

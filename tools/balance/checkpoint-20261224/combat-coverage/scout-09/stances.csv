@@ -1,0 +1,13 @@
+actor_id,opponent,role,case,subject_stance,opponent_stance,baseline,rounds,control_sha256,control_seed,subject_spend,opponent_spend,control_wins,control_timeouts,control_own_hp_floor,control_enemy_hp_floor
+td_gdi_humvee,ts_gdi_lightinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1680,1680,,,,
+td_gdi_humvee,ra1_soviets_rifleinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1680,1760,,,,
+td_nod_buggy,ts_nod_lightinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1770,1800,,,,
+td_nod_buggy,asianalliance_militia,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1770,1760,,,,
+ra1_allies_ranger,ts_gdi_lightinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1530,1560,,,,
+ra1_allies_ranger,tkm_rifleman,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1530,1560,,,,
+ra1_allies_reconranger,ts_nod_lightinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,2000,1920,,,,
+ra1_allies_reconranger,asianalliance_militia,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1500,1540,,,,
+td_gdi_humvee,ra1_allies_rifleinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1680,1760,,,,
+td_nod_buggy,ra1_allies_rifleinfantry,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1770,1760,,,,
+td_nod_buggy,td_gdi_minigunner,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1770,1760,,,,
+td_gdi_humvee,td_nod_minigunner,intended,both_ai,AttackAnything,AttackAnything,native_order_primary,,,,1680,1690,,,,

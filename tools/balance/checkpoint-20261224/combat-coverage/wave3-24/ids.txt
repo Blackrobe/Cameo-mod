@@ -1,0 +1,6 @@
+japan_archermaiden
+japan_imperialscoutsman
+light_inf
+ra2_soviets_conscript
+td_nod_buggy
+terran_vulture

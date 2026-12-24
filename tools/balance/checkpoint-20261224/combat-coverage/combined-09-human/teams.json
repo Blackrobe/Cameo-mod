@@ -1,0 +1,2245 @@
+{
+ "cases": [
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 174000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodline",
+   "round": 1,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 174000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodline",
+   "round": 2,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 174000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodline",
+   "round": 3,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 174000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodline",
+   "round": 4,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 52,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 118000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodrocket",
+   "round": 5,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 44,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 118000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodrocket",
+   "round": 6,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 450,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 56,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "West",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 118000,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodrocket",
+   "round": 7,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_nod_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 450,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_nod_attackbuggy",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 40,
+     "y": 47
+    },
+    {
+     "cost": 300,
+     "facing": "East",
+     "hp": 12000,
+     "id": "ts_nod_rocketinfantry",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 118000,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "ts_nod",
+   "package": "escort",
+   "profile": "nodrocket",
+   "round": 8,
+   "spend_a": 1580,
+   "spend_b": 1530
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 51,
+     "y": 49
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 52,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 317500,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmline",
+   "round": 9,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 45,
+     "y": 49
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 44,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 317500,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmline",
+   "round": 10,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 55,
+     "y": 49
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 56,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 317500,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmline",
+   "round": 11,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 45
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 41,
+     "y": 49
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 40,
+     "y": 48
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 317500,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmline",
+   "round": 12,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 45,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 51,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "West",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 52,
+     "y": 47
+    },
+    {
+     "cost": 200,
+     "facing": "West",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 52,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "West",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 52,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 199500,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmrocket",
+   "round": 13,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 50,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 51,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 45,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "East",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 44,
+     "y": 47
+    },
+    {
+     "cost": 200,
+     "facing": "East",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 44,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "East",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 44,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 4,
+   "hp_a": 124000,
+   "hp_b": 199500,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmrocket",
+   "round": 14,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "West",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 41,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "West",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 54,
+     "y": 50
+    },
+    {
+     "cost": 400,
+     "facing": "West",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 55,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "West",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 56,
+     "y": 47
+    },
+    {
+     "cost": 200,
+     "facing": "West",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 56,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "West",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 56,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 199500,
+   "orientation": 1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmrocket",
+   "round": 15,
+   "spend_a": 1580,
+   "spend_b": 1600
+  },
+  {
+   "a": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 16000,
+     "id": "ts_gdi_lightinfantry",
+     "x": 54,
+     "y": 49
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 47
+    },
+    {
+     "cost": 550,
+     "facing": "East",
+     "hp": 30000,
+     "id": "ts_gdi_wolverine",
+     "x": 55,
+     "y": 48
+    }
+   ],
+   "b": [
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 46
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 47
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 48
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 49
+    },
+    {
+     "cost": 120,
+     "facing": "East",
+     "hp": 29000,
+     "id": "tkm_rifleman",
+     "x": 42,
+     "y": 50
+    },
+    {
+     "cost": 400,
+     "facing": "East",
+     "hp": 27500,
+     "id": "tkm_technical",
+     "x": 41,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "East",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 40,
+     "y": 47
+    },
+    {
+     "cost": 200,
+     "facing": "East",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 40,
+     "y": 48
+    },
+    {
+     "cost": 200,
+     "facing": "East",
+     "hp": 9000,
+     "id": "tkm_rocketeer",
+     "x": 40,
+     "y": 49
+    }
+   ],
+   "cap_ticks": 1750,
+   "gap": 12,
+   "hp_a": 124000,
+   "hp_b": 199500,
+   "orientation": -1,
+   "owner_a": "ts_gdi",
+   "owner_b": "tkm",
+   "package": "escort",
+   "profile": "tkmrocket",
+   "round": 16,
+   "spend_a": 1580,
+   "spend_b": 1600
+  }
+ ],
+ "version": 1
+}

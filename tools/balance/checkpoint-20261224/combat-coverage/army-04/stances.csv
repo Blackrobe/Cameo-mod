@@ -1,0 +1,15 @@
+actor_id,opponent,role,case,subject_stance,opponent_stance,baseline,rounds,control_sha256,control_seed,control_wins,control_timeouts,control_own_hp_floor,control_enemy_hp_floor,subject_spend,opponent_spend
+army_machinegunner,td_gdi_minigunner,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,1680,1760
+army_machinegunner,td_nod_minigunner,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,1680,1690
+army_machinegunner,ts_gdi_lightinfantry,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,1680,1680
+army_machinegunner,ts_nod_lightinfantry,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,1680,1680
+army_machinegunner,ra1_allies_rifleinfantry,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,1680,1760
+army_machinegunner,tkm_rifleman,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,1680,1680
+army_machinegunner,td_gdi_rocketsoldier,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,2800,2700
+army_machinegunner,td_nod_rocketsoldier,intended,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,2800,2730
+army_machinegunner,td_gdi_battletank,counter,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,3920,3900
+army_machinegunner,td_nod_lighttank,counter,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,2800,2790
+army_machinegunner,td_gdi_humvee,counter,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,2800,2800
+army_machinegunner,td_nod_buggy,counter,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,6160,5900
+army_machinegunner,scrin_gun_walker,counter,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,3360,3500
+army_machinegunner,ts_gdi_wolverine,counter,both_ai,AttackAnything,AttackAnything,army-03,,,,,,,,2800,2750

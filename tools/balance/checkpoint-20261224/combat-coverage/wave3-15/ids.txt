@@ -1,0 +1,6 @@
+cabal_cyborginfantry
+cabal_devout
+corrino_lightinfantry
+harkonnen_lightinfantry
+tkm_marine
+tkm_sniper

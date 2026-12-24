@@ -1,0 +1,30 @@
+--- a/mods/cameo/ContentPacks/D2k/Atreides/yaml/buildings.yaml
++++ b/mods/cameo/ContentPacks/D2k/Atreides/yaml/buildings.yaml
+@@ -300,7 +300,9 @@
+ 		PauseOnCondition: disabled
+ 		Prerequisites:
+ 			1: ~techlevel.superweapons
+-		IconImage: atreides_ornithopter
++		IconImage: ornithopter
++		Icons:
++			1: icon
+ 		IconPalette: d2kunit
+ 		ChargeInterval: 4500
+ 		UnitTypes:
+@@ -326,9 +328,13 @@
+ 		OrderName: ornistrike
+ 		SupportPowerPaletteOrder: 10
+ 	ProduceActorPower@fremenguerilla:
+-		Name: Fremen Guerilla
+-		Description: Deploys 3 Fremen warriors anywhere on map
+-		Icon: fremenicon
++		Names:
++			1: Fremen Guerrillas
++		Descriptions:
++			1: Automatically produces three Fremen warriors at a Palace.
++		IconImage: fremen_faction
++		Icons:
++			1: icon
+ 		IconPalette: d2kunit
+ 		AllowMultiple: True
+ 		PauseOnCondition: disabled

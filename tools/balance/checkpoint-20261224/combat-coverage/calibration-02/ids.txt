@@ -1,0 +1,12 @@
+asianalliance_tankkiller
+corrino_sardaukar_laser
+corrino_trooper
+harkonnen_rockettrooper
+ixian_rockettrooper
+japan_tankbuster
+ordos_rockettrooper
+ra1_soviets_dragunovantimaterialsniper
+ra1_soviets_firerocketsoldier
+terran_marauder
+tkm_as42
+tkm_rocketeer

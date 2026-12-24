@@ -1,0 +1,9 @@
+actor_id,opponent,role,case,subject_stance,opponent_stance,baseline,rounds,control_sha256,control_seed,control_wins,control_timeouts,control_own_hp_floor,control_enemy_hp_floor,subject_spend,opponent_spend
+scrin_annihilator_tripod,td_gdi_predatortank,intended,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,15000
+scrin_annihilator_tripod,cabal_spidercnc4,intended,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,15000
+scrin_annihilator_tripod,ts_gdi_zonetrooper,counter,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,15000
+scrin_annihilator_tripod,ra1_allies_tankdestroyer,peer,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,14400
+scrin_reaper_tripod,td_gdi_predatortank,intended,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,15000
+scrin_reaper_tripod,cabal_spidercnc4,intended,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,15000
+scrin_reaper_tripod,ts_gdi_zonetrooper,counter,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,15000
+scrin_reaper_tripod,ra1_allies_tankdestroyer,peer,both_ai,AttackAnything,AttackAnything,stock,,,,,,,,15000,14400

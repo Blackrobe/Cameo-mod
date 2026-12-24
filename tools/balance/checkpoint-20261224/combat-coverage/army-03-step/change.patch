@@ -1,0 +1,39 @@
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
+@@ -560,13 +560,13 @@
+ 		InvalidTargets: Air, Infantry
+ 		Damage: 5160
+ 		Versus:
+-			Scout: 50
++			Scout: 32
+ 			Light: 46
+ 			Medium: 20
+ 			Heavy: 15
+ 			Superheavy: 12
+ 		PercentageVersus:
+-			Scout: 8
++			Scout: 5
+ 			Light: 6
+ 			Medium: 3
+ 			Heavy: 2
+@@ -576,14 +576,14 @@
+ 		InvalidTargets: Air
+ 		ValidRelationships: Ally, Neutral, Enemy
+ 		FriendlyFireDamage: 50
+-		FriendlyFireSpread: 5
++		FriendlyFireSpread: 4
+ 		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
+ 		Damage: 12000
+-		Range: 0, 448, 736, 1088
+-		Falloff: 100, 100, 35, 0
+-		Versus:
+-			None: 190
+-			Flak: 190
++		Range: 0, 448, 896, 1280
++		Falloff: 100, 100, 60, 0
++		Versus:
++			None: 250
++			Flak: 250
+ 			Plate: 65
+ 			Heroic: 38
+ 			Scout: 20

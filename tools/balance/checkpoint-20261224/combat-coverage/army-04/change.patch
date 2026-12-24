@@ -1,0 +1,96 @@
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/infantry.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/infantry.yaml
+@@ -204,17 +204,19 @@
+ 	Mobile:
+ 		Speed: 49
+ 	Health:
+-		HP: 19000
+-	ChangesHealth@SelfHealing:
+-		Step: 30
+-	Armament@PRIMARY:
++		HP: 54000
++	RevealsShroud:
++		Range: 7c0
++	ChangesHealth@SelfHealing:
++		Step: 30
++	Armament@PRIMARY:
++		Weapon: armymen_machinegunner_field
++		LocalOffset: 500,0,400
++	Armament@GARRISONED:
++		Name: garrisoned
+ 		Weapon: armymen_machinegunner_machinegun
+-		LocalOffset: 500,0,400
+-	Armament@GARRISONED:
+-		Name: garrisoned
+-		Weapon: armymen_machinegunner_machinegun
+-	AttackFrontal:
+-		FacingTolerance: 0
++	AttackFrontal:
++		FacingTolerance: 8
+ 	Voiced:
+ 		VoiceSet: Armymen_Grunt
+ 	RenderSprites:
+--- a/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
++++ b/mods/cameo/ContentPacks/ArmyMen/yaml/weapons.yaml
+@@ -548,6 +548,61 @@
+ 			SubmarineHeavy: 7
+ 	Warhead@ShieldHit:
+ 		InvalidTargets: Air
++# Field gun only. Keep the garrison's firing profile unchanged.
++armymen_machinegunner_field:
++	Inherits: armymen_machinegunner_machinegun
++	ReloadDelay: 14
++	Burst: 3
++	BurstDelays: 2
++	Warhead@Concrete:
++		Damage: 12
++	Warhead@Bullet_Medium_Flat:
++		InvalidTargets: Air, Infantry
++		Damage: 5160
++		Versus:
++			Scout: 32
++			Light: 46
++			Medium: 20
++			Heavy: 15
++			Superheavy: 12
++		PercentageVersus:
++			Scout: 5
++			Light: 6
++			Medium: 3
++			Heavy: 2
++			Superheavy: 1
++	Warhead@Infantry: AreaDamage
++		ValidTargets: Infantry
++		InvalidTargets: Air
++		ValidRelationships: Ally, Neutral, Enemy
++		FriendlyFireDamage: 50
++		FriendlyFireSpread: 4
++		DamageTypes: Prone75Percent, TriggerProne, ExplosionDeath
++		Damage: 12000
++		Range: 0, 448, 896, 1280
++		Falloff: 100, 100, 60, 0
++		Versus:
++			None: 250
++			Flak: 250
++			Plate: 65
++			Heroic: 38
++			Scout: 20
++			Light: 20
++			Medium: 9
++			Heavy: 7
++			Superheavy: 5
++			CyborgLight: 63
++			CyborgMedium: 50
++			CyborgHeavy: 44
++			CyborgHeroic: 30
++			AntiAirInfantry: 75
++			Shield: 65
++			HAZMAT: 43
++			COMPOSITE: 18
++			BLAST: 29
++			REFLECTOR: 30
++			ARMOR: 30
++
+ armymen_glass_laser:
+ 	Inherits@roleflat: ^Warhead_Laser_Heavy_Flat
+ 	Inherits@wh2: ^Warhead_Laser_Heavy

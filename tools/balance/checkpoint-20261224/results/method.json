@@ -1,0 +1,923 @@
+{
+  "data": {
+    "foreman/crosswalk1400/proof.json": "b1df59237858d6a0dc7434e31315e7518740f9689e4794df5b3554d296323801",
+    "foreman/crosswalk1400/questions.csv": "75c197da75150efe1a0cf39261abbee2d160f5bbf664a8cc63e7cc8647b0a5d6",
+    "foreman/1400/games.json": "5beb6c61acadb90365871e07b80a82a497dc8b76eab9cafd80913705bfd8c6eb",
+    "foreman/field1400/sides.csv": "2f798064ce0ab6e2669344b99025f5587ce6e24782ba6ea4e51cd188463c5afc",
+    "foreman/field1400/actors.csv": "9fcf57d987a16286955e7a0e96440902c07271477985010b8e8eb84dbd4b8f84",
+    "foreman/routes1400/review-signals.csv": "cc41b4d8c96f5b9610b117cf839a4da350187296d327dff8fb4619e92982a795",
+    "foreman/1400/summary.json": "1b74a5f6174fe8daea28787f6d7c0e45e3478d54c7323edb30c15231f40e7eac",
+    "foreman/1400/rate-projections.json": "a5f2a718ea286bfdba6a1b97ba1b3a9a36b6fe116953cada40633d4f6e83f2d9",
+    "foreman/1400/trials.json": "293dd947ca322ee3d02a0be9f07e3eb48be6da26f61fcd2bf6d33a19c645dc5e",
+    "combat-coverage/stance-01/roster.csv": "3c7bc2e1b33c804c6de10ca5f3d159ba3cd79ab2d0d7a1033d9c45bc52a10598"
+  },
+  "until": "2026-12-24T07:00:06+00:00",
+  "left": 65.43805555555555,
+  "targets": {
+    "defense": {
+      "total": 179,
+      "remaining": 179,
+      "needed_h": 2.735,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "primary_combat": {
+      "total": 797,
+      "remaining": 789,
+      "needed_h": 12.057,
+      "observed_recent": 1.9942,
+      "observed_all": 1.2192
+    },
+    "structure": {
+      "total": 421,
+      "remaining": 421,
+      "needed_h": 6.434,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "support": {
+      "total": 142,
+      "remaining": 142,
+      "needed_h": 2.17,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "economy": {
+      "total": 39,
+      "remaining": 39,
+      "needed_h": 0.596,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "other": {
+      "total": 626,
+      "remaining": 626,
+      "needed_h": 9.566,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "special_payload": {
+      "total": 1,
+      "remaining": 1,
+      "needed_h": 0.015,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "faction": {
+      "total": 33,
+      "remaining": 33,
+      "needed_h": 0.504,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    },
+    "power": {
+      "total": 95,
+      "remaining": 95,
+      "needed_h": 1.452,
+      "observed_recent": 0.0,
+      "observed_all": 0.0
+    }
+  },
+  "perhour": 35.52978431680513,
+  "seconds_per_unit": 101.32344086021503,
+  "catalog": {
+    "defense": {
+      "n": 179,
+      "seen": 86,
+      "paid_or_placed_signal": 86,
+      "variety": 19
+    },
+    "primary_combat": {
+      "n": 797,
+      "seen": 447,
+      "paid_or_placed_signal": 376,
+      "variety": 97
+    },
+    "structure": {
+      "n": 421,
+      "seen": 273,
+      "paid_or_placed_signal": 241,
+      "variety": 56
+    },
+    "support": {
+      "n": 142,
+      "seen": 86,
+      "paid_or_placed_signal": 76,
+      "variety": 25
+    },
+    "economy": {
+      "n": 39,
+      "seen": 37,
+      "paid_or_placed_signal": 1,
+      "variety": 0
+    },
+    "other": {
+      "n": 626,
+      "seen": 278,
+      "paid_or_placed_signal": 233,
+      "variety": 70
+    },
+    "special_payload": {
+      "n": 1,
+      "seen": 0,
+      "paid_or_placed_signal": 0,
+      "variety": 0
+    },
+    "faction": {
+      "n": 0,
+      "seen": 0,
+      "paid_or_placed_signal": 0,
+      "variety": 0
+    },
+    "power": {
+      "n": 0,
+      "seen": 0,
+      "paid_or_placed_signal": 0,
+      "variety": 0
+    }
+  },
+  "combat": {
+    "direct": 371,
+    "air": 85,
+    "delivery": 23,
+    "objective": 56,
+    "loaded_transport": 46,
+    "conditional": 76,
+    "limited": 63,
+    "naval": 52,
+    "airborne_infantry": 9,
+    "carrier": 13,
+    "control": 1,
+    "scenario": 2
+  },
+  "sampling": {
+    "direct": [
+      261,
+      220,
+      161
+    ],
+    "air": [
+      34,
+      27,
+      13
+    ],
+    "naval": [
+      0,
+      0,
+      0
+    ],
+    "conditional": [
+      59,
+      49,
+      35
+    ]
+  },
+  "simulation": {
+    "one0": {
+      "all": {
+        "n": 868,
+        "stops": 855,
+        "fit": 437,
+        "contradicted": 88,
+        "unseen_below10": 12,
+        "unseen_below20": 37,
+        "upper_saving_pct": 73.88,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "dune-candidate ixian_rockettrooper vs asianalliance_tankkiller",
+          "calibration01-baseline army_bazooka vs td_nod_rocketsoldier",
+          "calibration02-baseline ra1_soviets_firerocketsoldier vs ts_gdi_titan"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 605,
+        "fit": 321,
+        "contradicted": 61,
+        "unseen_below10": 7,
+        "unseen_below20": 23,
+        "upper_saving_pct": 73.66,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "dune-candidate ixian_rockettrooper vs asianalliance_tankkiller",
+          "calibration01-baseline army_bazooka vs td_nod_rocketsoldier",
+          "calibration02-baseline ra1_soviets_firerocketsoldier vs ts_gdi_titan"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 250,
+        "fit": 116,
+        "contradicted": 27,
+        "unseen_below10": 5,
+        "unseen_below20": 14,
+        "upper_saving_pct": 74.4,
+        "examples": [
+          "w3-12 ixian_heavykodatank vs td_gdi_humvee",
+          "w3-12 ixian_kodatank vs td_gdi_battletank",
+          "w3-12 ixian_kodatank vs td_gdi_humvee",
+          "w3-12 ixian_mongoose vs td_gdi_battletank"
+        ]
+      }
+    },
+    "one25": {
+      "all": {
+        "n": 868,
+        "stops": 781,
+        "fit": 405,
+        "contradicted": 50,
+        "unseen_below10": 8,
+        "unseen_below20": 27,
+        "upper_saving_pct": 67.48,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "dune-candidate ixian_rockettrooper vs asianalliance_tankkiller",
+          "calibration02-baseline ra1_soviets_firerocketsoldier vs ts_gdi_titan",
+          "dune-stock ordos_rockettrooper vs ts_gdi_titan"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 550,
+        "fit": 297,
+        "contradicted": 34,
+        "unseen_below10": 6,
+        "unseen_below20": 17,
+        "upper_saving_pct": 66.96,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "dune-candidate ixian_rockettrooper vs asianalliance_tankkiller",
+          "calibration02-baseline ra1_soviets_firerocketsoldier vs ts_gdi_titan",
+          "dune-stock ordos_rockettrooper vs ts_gdi_titan"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 231,
+        "fit": 108,
+        "contradicted": 16,
+        "unseen_below10": 2,
+        "unseen_below20": 10,
+        "upper_saving_pct": 68.75,
+        "examples": [
+          "w3-12 ixian_kodatank vs td_gdi_battletank",
+          "w3-12 ixian_kodatank vs td_gdi_humvee",
+          "w3-12 ixian_mongoose vs td_gdi_battletank",
+          "w3-12 ixian_heavykodatank vs ts_nod_rocketinfantry"
+        ]
+      }
+    },
+    "one50": {
+      "all": {
+        "n": 868,
+        "stops": 622,
+        "fit": 348,
+        "contradicted": 11,
+        "unseen_below10": 2,
+        "unseen_below20": 6,
+        "upper_saving_pct": 53.74,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "escort01-stock tkm_technical vs td_gdi_orca",
+          "w3-02 ts_nod_attackcycle vs ts_gdi_wolverine",
+          "w3-06 ts_gdi_titan vs tkm_technical"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 440,
+        "fit": 259,
+        "contradicted": 7,
+        "unseen_below10": 2,
+        "unseen_below20": 5,
+        "upper_saving_pct": 53.57,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "escort01-stock tkm_technical vs td_gdi_orca",
+          "w3-02 ts_nod_attackcycle vs ts_gdi_wolverine",
+          "w3-06 ts_gdi_titan vs tkm_technical"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 182,
+        "fit": 89,
+        "contradicted": 4,
+        "unseen_below10": 0,
+        "unseen_below20": 1,
+        "upper_saving_pct": 54.17,
+        "examples": [
+          "w3-13 ts_gdi_hovermlrs vs ts_nod_attackcycle",
+          "w3-18 corrino_sardaukar_javelin vs td_gdi_battletank",
+          "w3-18 corrino_sardaukar_javelin vs asianalliance_veteranarcher",
+          "w3-18 corrino_sardaukar_javelin vs td_nod_lighttank"
+        ]
+      }
+    },
+    "one70": {
+      "all": {
+        "n": 868,
+        "stops": 403,
+        "fit": 243,
+        "contradicted": 3,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 34.82,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "escort01-stock tkm_technical vs td_gdi_orca",
+          "w3-10 scrin_corrupter vs td_gdi_battletank"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 288,
+        "fit": 178,
+        "contradicted": 3,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 35.06,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "escort01-stock tkm_technical vs td_gdi_orca",
+          "w3-10 scrin_corrupter vs td_gdi_battletank"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 115,
+        "fit": 65,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 34.23,
+        "examples": []
+      }
+    },
+    "adverse0": {
+      "all": {
+        "n": 868,
+        "stops": 801,
+        "fit": 422,
+        "contradicted": 34,
+        "unseen_below10": 6,
+        "unseen_below20": 21,
+        "upper_saving_pct": 46.14,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "calibration01-baseline army_bazooka vs td_nod_rocketsoldier",
+          "dune-stock ordos_rockettrooper vs asianalliance_tankkiller",
+          "dune-stock ordos_rockettrooper vs ts_nod_rocketinfantry"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 568,
+        "fit": 309,
+        "contradicted": 24,
+        "unseen_below10": 3,
+        "unseen_below20": 12,
+        "upper_saving_pct": 46.1,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "calibration01-baseline army_bazooka vs td_nod_rocketsoldier",
+          "dune-stock ordos_rockettrooper vs asianalliance_tankkiller",
+          "dune-stock ordos_rockettrooper vs ts_nod_rocketinfantry"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 233,
+        "fit": 113,
+        "contradicted": 10,
+        "unseen_below10": 3,
+        "unseen_below20": 9,
+        "upper_saving_pct": 46.23,
+        "examples": [
+          "w3-12 asianalliance_veteranarcher vs td_gdi_battletank",
+          "w3-13 ts_gdi_hovermlrs vs ts_nod_attackcycle",
+          "w3-13 ts_nod_attackcycle vs ixian_kodatank",
+          "w3-14 army_tank vs td_nod_lighttank"
+        ]
+      }
+    },
+    "adverse25": {
+      "all": {
+        "n": 868,
+        "stops": 727,
+        "fit": 393,
+        "contradicted": 14,
+        "unseen_below10": 2,
+        "unseen_below20": 13,
+        "upper_saving_pct": 41.88,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "dune-stock ordos_rockettrooper vs asianalliance_tankkiller",
+          "dune-stock ordos_rockettrooper vs ts_nod_rocketinfantry",
+          "escort01-stock ts_gdi_wolverinemkii vs td_gdi_orca"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 514,
+        "fit": 288,
+        "contradicted": 11,
+        "unseen_below10": 1,
+        "unseen_below20": 7,
+        "upper_saving_pct": 41.72,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "dune-stock ordos_rockettrooper vs asianalliance_tankkiller",
+          "dune-stock ordos_rockettrooper vs ts_nod_rocketinfantry",
+          "escort01-stock ts_gdi_wolverinemkii vs td_gdi_orca"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 213,
+        "fit": 105,
+        "contradicted": 3,
+        "unseen_below10": 1,
+        "unseen_below20": 6,
+        "upper_saving_pct": 42.26,
+        "examples": [
+          "w3-13 ts_gdi_hovermlrs vs ts_nod_attackcycle",
+          "w3-14 ra1_allies_tankdestroyer vs td_nod_lighttank",
+          "w3-18 corrino_sardaukar_javelin vs asianalliance_veteranarcher"
+        ]
+      }
+    },
+    "adverse50": {
+      "all": {
+        "n": 868,
+        "stops": 564,
+        "fit": 321,
+        "contradicted": 3,
+        "unseen_below10": 0,
+        "unseen_below20": 1,
+        "upper_saving_pct": 32.49,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "w3-02 ts_nod_attackcycle vs ts_gdi_wolverine",
+          "w3-18 corrino_sardaukar_javelin vs asianalliance_veteranarcher"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 398,
+        "fit": 239,
+        "contradicted": 2,
+        "unseen_below10": 0,
+        "unseen_below20": 1,
+        "upper_saving_pct": 32.31,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca",
+          "w3-02 ts_nod_attackcycle vs ts_gdi_wolverine"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 166,
+        "fit": 82,
+        "contradicted": 1,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 32.94,
+        "examples": [
+          "w3-18 corrino_sardaukar_javelin vs asianalliance_veteranarcher"
+        ]
+      }
+    },
+    "adverse70": {
+      "all": {
+        "n": 868,
+        "stops": 364,
+        "fit": 220,
+        "contradicted": 1,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 20.97,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 261,
+        "fit": 164,
+        "contradicted": 1,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 21.19,
+        "examples": [
+          "army-cabal-trial cabal_dissolver vs td_gdi_orca"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 103,
+        "fit": 56,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 20.44,
+        "examples": []
+      }
+    },
+    "diverse0": {
+      "all": {
+        "n": 868,
+        "stops": 804,
+        "fit": 424,
+        "contradicted": 37,
+        "unseen_below10": 9,
+        "unseen_below20": 29,
+        "upper_saving_pct": 46.31,
+        "examples": [
+          "default01-stance japan_samurai vs td_gdi_humvee",
+          "dune-stock ordos_rockettrooper vs asianalliance_tankkiller",
+          "escort01-stock tkm_technical vs ts_gdi_titan",
+          "escort01-stock ts_gdi_wolverinemkii vs tkm_quadtruck"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 569,
+        "fit": 313,
+        "contradicted": 25,
+        "unseen_below10": 6,
+        "unseen_below20": 17,
+        "upper_saving_pct": 46.19,
+        "examples": [
+          "default01-stance japan_samurai vs td_gdi_humvee",
+          "dune-stock ordos_rockettrooper vs asianalliance_tankkiller",
+          "escort01-stock tkm_technical vs ts_gdi_titan",
+          "escort01-stock ts_gdi_wolverinemkii vs tkm_quadtruck"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 235,
+        "fit": 111,
+        "contradicted": 12,
+        "unseen_below10": 3,
+        "unseen_below20": 12,
+        "upper_saving_pct": 46.63,
+        "examples": [
+          "w3-12 ixian_kodatank vs td_gdi_battletank",
+          "w3-12 ixian_mongoose vs td_gdi_battletank",
+          "w3-12 ixian_mongoose vs td_nod_lighttank",
+          "w3-12 ixian_heavykodatank vs ts_nod_rocketinfantry"
+        ]
+      }
+    },
+    "diverse25": {
+      "all": {
+        "n": 868,
+        "stops": 730,
+        "fit": 391,
+        "contradicted": 19,
+        "unseen_below10": 2,
+        "unseen_below20": 13,
+        "upper_saving_pct": 42.05,
+        "examples": [
+          "escort01-stock tkm_technical vs ts_gdi_titan",
+          "escort01-stock ts_gdi_wolverinemkii vs tkm_quadtruck",
+          "w3-02 ts_nod_attackcycle vs td_gdi_battletank",
+          "w3-03 scrin_shard_walker vs td_gdi_battletank"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 515,
+        "fit": 289,
+        "contradicted": 12,
+        "unseen_below10": 2,
+        "unseen_below20": 9,
+        "upper_saving_pct": 41.8,
+        "examples": [
+          "escort01-stock tkm_technical vs ts_gdi_titan",
+          "escort01-stock ts_gdi_wolverinemkii vs tkm_quadtruck",
+          "w3-02 ts_nod_attackcycle vs td_gdi_battletank",
+          "w3-03 scrin_shard_walker vs td_gdi_battletank"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 215,
+        "fit": 102,
+        "contradicted": 7,
+        "unseen_below10": 0,
+        "unseen_below20": 4,
+        "upper_saving_pct": 42.66,
+        "examples": [
+          "w3-12 ixian_kodatank vs td_gdi_battletank",
+          "w3-12 ixian_heavykodatank vs ts_nod_rocketinfantry",
+          "w3-12 ra1_soviets_heavytank vs td_gdi_battletank",
+          "w3-14 corrino_combattank vs td_gdi_battletank"
+        ]
+      }
+    },
+    "diverse50": {
+      "all": {
+        "n": 868,
+        "stops": 571,
+        "fit": 333,
+        "contradicted": 3,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 32.89,
+        "examples": [
+          "w3-10 scrin_corrupter vs td_gdi_battletank",
+          "w3-18 corrino_sardaukar_javelin vs td_gdi_battletank",
+          "w3-18 corrino_sardaukar_javelin vs td_nod_lighttank"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 405,
+        "fit": 246,
+        "contradicted": 1,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 32.87,
+        "examples": [
+          "w3-10 scrin_corrupter vs td_gdi_battletank"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 166,
+        "fit": 87,
+        "contradicted": 2,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 32.94,
+        "examples": [
+          "w3-18 corrino_sardaukar_javelin vs td_gdi_battletank",
+          "w3-18 corrino_sardaukar_javelin vs td_nod_lighttank"
+        ]
+      }
+    },
+    "diverse70": {
+      "all": {
+        "n": 868,
+        "stops": 361,
+        "fit": 224,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 20.79,
+        "examples": []
+      },
+      "old": {
+        "n": 616,
+        "stops": 259,
+        "fit": 168,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 21.02,
+        "examples": []
+      },
+      "new": {
+        "n": 252,
+        "stops": 102,
+        "fit": 56,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 20.24,
+        "examples": []
+      }
+    },
+    "other_diagonal0": {
+      "all": {
+        "n": 868,
+        "stops": 795,
+        "fit": 428,
+        "contradicted": 28,
+        "unseen_below10": 11,
+        "unseen_below20": 33,
+        "upper_saving_pct": 45.79,
+        "examples": [
+          "dune-candidate ixian_rockettrooper vs asianalliance_tankkiller",
+          "calibration02-baseline ra1_soviets_firerocketsoldier vs ts_gdi_titan",
+          "dune-stock ordos_rockettrooper vs ts_gdi_titan",
+          "escort01-stock ra1_allies_reconranger vs td_nod_lighttank"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 566,
+        "fit": 316,
+        "contradicted": 22,
+        "unseen_below10": 6,
+        "unseen_below20": 22,
+        "upper_saving_pct": 45.94,
+        "examples": [
+          "dune-candidate ixian_rockettrooper vs asianalliance_tankkiller",
+          "calibration02-baseline ra1_soviets_firerocketsoldier vs ts_gdi_titan",
+          "dune-stock ordos_rockettrooper vs ts_gdi_titan",
+          "escort01-stock ra1_allies_reconranger vs td_nod_lighttank"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 229,
+        "fit": 112,
+        "contradicted": 6,
+        "unseen_below10": 5,
+        "unseen_below20": 11,
+        "upper_saving_pct": 45.44,
+        "examples": [
+          "w3-12 ixian_heavykodatank vs td_gdi_humvee",
+          "w3-12 ixian_mongoose vs ts_gdi_hovermlrs",
+          "w3-13 ts_gdi_hovermlrs vs ts_nod_attackcycle",
+          "w3-14 tkm_technicaltank vs japan_igomediumtank"
+        ]
+      }
+    },
+    "other_diagonal25": {
+      "all": {
+        "n": 868,
+        "stops": 731,
+        "fit": 406,
+        "contradicted": 10,
+        "unseen_below10": 4,
+        "unseen_below20": 17,
+        "upper_saving_pct": 42.11,
+        "examples": [
+          "dune-stock ordos_rockettrooper vs ts_gdi_titan",
+          "w3-01 trooper vs ts_gdi_titan",
+          "w3-06 ts_gdi_titan vs tkm_technical",
+          "w3-07 td_gdi_shotgunner vs ts_nod_lightinfantry"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 520,
+        "fit": 302,
+        "contradicted": 7,
+        "unseen_below10": 3,
+        "unseen_below20": 14,
+        "upper_saving_pct": 42.21,
+        "examples": [
+          "dune-stock ordos_rockettrooper vs ts_gdi_titan",
+          "w3-01 trooper vs ts_gdi_titan",
+          "w3-06 ts_gdi_titan vs tkm_technical",
+          "w3-07 td_gdi_shotgunner vs ts_nod_lightinfantry"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 211,
+        "fit": 104,
+        "contradicted": 3,
+        "unseen_below10": 1,
+        "unseen_below20": 3,
+        "upper_saving_pct": 41.87,
+        "examples": [
+          "w3-12 ixian_heavykodatank vs td_gdi_humvee",
+          "w3-12 ixian_mongoose vs ts_gdi_hovermlrs",
+          "w3-14 tkm_technicaltank vs japan_igomediumtank"
+        ]
+      }
+    },
+    "other_diagonal50": {
+      "all": {
+        "n": 868,
+        "stops": 571,
+        "fit": 334,
+        "contradicted": 1,
+        "unseen_below10": 1,
+        "unseen_below20": 6,
+        "upper_saving_pct": 32.89,
+        "examples": [
+          "w3-10 scrin_corrupter vs army_bazooka"
+        ]
+      },
+      "old": {
+        "n": 616,
+        "stops": 410,
+        "fit": 248,
+        "contradicted": 1,
+        "unseen_below10": 1,
+        "unseen_below20": 6,
+        "upper_saving_pct": 33.28,
+        "examples": [
+          "w3-10 scrin_corrupter vs army_bazooka"
+        ]
+      },
+      "new": {
+        "n": 252,
+        "stops": 161,
+        "fit": 86,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 31.94,
+        "examples": []
+      }
+    },
+    "other_diagonal70": {
+      "all": {
+        "n": 868,
+        "stops": 365,
+        "fit": 227,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 21.03,
+        "examples": []
+      },
+      "old": {
+        "n": 616,
+        "stops": 267,
+        "fit": 178,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 21.67,
+        "examples": []
+      },
+      "new": {
+        "n": 252,
+        "stops": 98,
+        "fit": 49,
+        "contradicted": 0,
+        "unseen_below10": 0,
+        "unseen_below20": 0,
+        "upper_saving_pct": 19.44,
+        "examples": []
+      }
+    }
+  },
+  "field": {
+    "eligible_order_questions": 868,
+    "matching_human_orders": 89,
+    "matching_human_units": 36,
+    "explicit_defend_units": 33,
+    "field_total": 41,
+    "mean": 191.96,
+    "median": 170.0,
+    "sampled_time_hours": 2.186,
+    "field_opps_maps": {
+      "i": 41,
+      "n": 316,
+      "two": 100,
+      "diverse": 89,
+      "factions": 7,
+      "seconds": 225.0
+    },
+    "teams": 33,
+    "additional_seats_at_least": 29,
+    "pairs_floor": 15,
+    "all_pairs": 528,
+    "swapped_pairs_floor_hours": 56.31,
+    "using_unique_only_unrealistic": "Assumes perfect scheduling and 100 percent utilization. Faction count uses observed opponents and map variation. No claims about quality from coverage alone.",
+    "series": [
+      {
+        "i": 10,
+        "n": 110,
+        "two": 10,
+        "diverse": 0,
+        "factions": 0,
+        "seconds": 115.0
+      },
+      {
+        "i": 20,
+        "n": 243,
+        "two": 53,
+        "diverse": 20,
+        "factions": 3,
+        "seconds": 200.0
+      },
+      {
+        "i": 30,
+        "n": 290,
+        "two": 87,
+        "diverse": 65,
+        "factions": 6,
+        "seconds": 185.0
+      },
+      {
+        "i": 31,
+        "n": 290,
+        "two": 87,
+        "diverse": 65,
+        "factions": 6,
+        "seconds": 150.0
+      },
+      {
+        "i": 41,
+        "n": 316,
+        "two": 100,
+        "diverse": 89,
+        "factions": 7,
+        "seconds": 225.0
+      }
+    ]
+  },
+  "limits": "Different scopes never pooled to claim completions. Seconds per decision is the overall pacing constraint. No prediction replaces an actual result. Downsampling compares withheld orientations and gaps. No claim of independence, cross-build validity or unobserved counter safety."
+}

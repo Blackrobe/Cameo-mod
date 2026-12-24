@@ -1,0 +1,15 @@
+army_bazooka
+asianalliance_japanesesamurai
+asianalliance_tankkiller
+cabal_ascended
+japan_samurai
+protoss_legionnaire
+protoss_zealot
+ra1_soviets_dragunovantimaterialsniper
+terran_firebat
+terran_harakan
+terran_marauder
+tkm_rocketeer
+tkm_thermonaut
+zerg_talon
+zerg_zergling

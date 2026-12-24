@@ -1,0 +1,13 @@
+actor_id,opponent,role,case,subject_stance,opponent_stance,baseline,rounds,control_sha256,control_seed,subject_spend,opponent_spend,control_wins,control_timeouts,control_own_hp_floor,control_enemy_hp_floor
+ts_gdi_lightinfantry,ra1_allies_ranger,control,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1560,1530,,,,
+td_gdi_minigunner,td_nod_minigunner,peer,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1760,1820,,,,
+td_gdi_minigunner,corrino_sardaukar_bazooka,intended,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1760,1800,,,,
+td_nod_minigunner,td_gdi_rocketsoldier,intended,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1820,1800,,,,
+td_nod_minigunner,td_gdi_humvee,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1690,1680,,,,
+td_gdi_minigunner,td_nod_buggy,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1760,1770,,,,
+td_nod_minigunner,ts_nod_attackbuggy,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1820,1800,,,,
+td_gdi_minigunner,ts_gdi_wolverine,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1650,1650,,,,
+td_nod_minigunner,ts_gdi_wolverine,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1690,1650,,,,
+td_gdi_minigunner,ra1_soviets_gatlingtank,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1100,1100,,,,
+td_gdi_minigunner,ra1_allies_mediumtank,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1320,1280,,,,
+td_nod_minigunner,td_gdi_battletank,counter,both_ai,AttackAnything,AttackAnything,matched_frozen_stock,,,,1300,1300,,,,

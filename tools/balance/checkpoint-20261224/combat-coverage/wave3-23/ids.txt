@@ -1,0 +1,6 @@
+wc2_humans_elvenarcher
+wc2_humans_elvenranger
+wc2_humans_footman
+wc2_orcs_grunt
+wc2_orcs_trollaxethrower
+wc2_orcs_trollberserker
