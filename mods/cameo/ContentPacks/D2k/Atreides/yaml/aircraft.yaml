@@ -68,6 +68,41 @@ atreides_ornithopter:
 	Targetable:
 		TargetTypes: Air
 
+# Palace flights use a scripted target and leave the map after one pass.
+atreides_ornithopter_bomber:
+	Inherits: ^AirstrikePlane
+	Inherits@Armor: ^D2K_GeneralPurposeArmor
+	Tooltip:
+		Name: actor_atreides_ornithopter.name
+	Valued:
+		Cost: 1500
+	Health:
+		HP: 50000
+	Armor:
+		Type: Light
+	Aircraft:
+		CruiseAltitude: 2160
+		Speed: 224
+		TurnSpeed: 20
+		Repulsable: False
+	RenderSprites:
+		Image: ornithopter
+		PlayerPalette: player_rgba
+	SpawnActorOnDeath:
+		Actor: atreides_ornithopter_husk
+	AttackBomber:
+		Armaments: bombs, gun
+		FacingTolerance: 32
+	Armament@BOMBS:
+		Name: bombs
+		Weapon: OrniBomb
+		LocalOffset: 0,-256,-128
+	Armament@GUN:
+		Name: gun
+		Weapon: OrniGun
+		LocalOffset: 256,0,0
+	RejectsOrders:
+
 atreides_ornithopter_husk:
 	Inherits: ^PlaneHusk
 	Tooltip:

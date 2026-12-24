@@ -152,6 +152,10 @@ harkonnen_sardaukar:
 		IdleSequences: stand
 		StandSequences: stand
 		DefaultAttackSequence: shoot
+	# The Baron sheet has one directional death and a separate crushed sequence.
+	WithDeathAnimation:
+		UseDeathTypeSuffix: false
+	-WithDeathAnimation@effect:
 	RenderSprites:
 		Image: harkonnen_sardaukar_baron_elite
 	Voiced:

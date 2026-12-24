@@ -51,7 +51,7 @@ army_bazooka:
 		BuildPaletteOrder: 30
 		Prerequisites: ~army_barracks
 		Queue: Infantry, RAInfantry
-		Description: template_scout_infantry.description
+		Description: actor_e3.description
 	Mobile:
 		Speed: 50
 	Health:

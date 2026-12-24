@@ -162,6 +162,9 @@ cabal_rocketcyborg:
 	Inherits@RECLAMATION: ^CabalUpgradeReclamationProtocols
 	Inherits@OVERCHARGE: ^CabalUpgradeOverchargedServos
 	Inherits@VehicleTurnRateInfantry: ^VehicleTurnRateInfantry
+	AutoTargetPriority@AIR:
+		ValidTargets: Air
+		InvalidTargets: NoAutoTarget
 	Armor:
 		Type: Flak
 		-RequiresCondition:
@@ -1028,6 +1031,7 @@ cabal_eliminator800:
 cabal_dissolver:
 	Inherits: ^Soldier
 	Inherits@Template: ^HeavyInfantryTemplate
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
 	Inherits@Cyborg: ^TSCyborgs
 	Inherits@CyberneticPlating: ^CabalUpgradeCyberneticPlating
 	Inherits@OVERCHARGE: ^CabalUpgradeOverchargedServos
